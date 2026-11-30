@@ -1,0 +1,3005 @@
+{
+ "ato": 1,
+ "titulo": "A Queda",
+ "versao": 1,
+ "epigrafe": {
+  "texto": "Virá um que cura, e as multidões o chamarão de luz...",
+  "fonte": "Códice do Vigia, folha rasgada"
+ },
+ "capitulos": [
+  {
+   "id": "prologo",
+   "titulo": "Prólogo — O que Nikola sabe",
+   "blocos": [
+    {
+     "tipo": "nota",
+     "texto": "*Quem fala aqui é o Irmão Nikola. O jogador ainda não sabe quem ele é.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Toda casa guarda um tesouro. Quase nunca é o que está no cofre. Para descobrir qual é, basta ver o que o dono salva quando a casa pega fogo."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Eu não enxergo há vinte e dois anos. As pessoas acham que isso me tirou alguma coisa. Tirou as cores, é verdade. Tirou o rosto da minha mãe, que eu já não consigo lembrar direito. Mas me deu outra coisa: aprendi a ver o que as pessoas fazem quando acham que ninguém está olhando."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E descobri um segredo tão simples que quase ninguém acredita nele. Nós não nos tornamos quem somos nos grandes momentos. Os grandes momentos só revelam o que já estávamos construindo. Uma mentira pequena numa terça-feira. Uma gentileza que ninguém viu. Um silêncio quando alguém precisava de uma palavra. Uma porta onde não entramos."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Pedra sobre pedra, todo homem e toda mulher levanta uma casa por dentro. A maioria nunca percebe que está construindo. Até o dia em que olha em volta e descobre que mora exatamente naquilo que escolheu."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Vou contar a história de alguém que perdeu a casa de fora numa única noite. E que, por isso, foi {obrigado|obrigada} a olhar para a de dentro."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Vaelor estava morrendo naquele ano. Morria de duas formas. A primeira era a guerra: o rei Aldric tinha morrido sem filhos, e as grandes casas se lançaram sobre o Trono de Sal como cães sobre um osso. A segunda era a Febre Cinza. Começava com um frio nas mãos. Depois a pele perdia a cor, ficava cinzenta como a cinza de uma lareira apagada. No nono dia, a pessoa simplesmente parava de respirar. Não havia remédio. Não havia oração que funcionasse. Os sinos tocavam tanto pelos mortos que as crianças aprenderam a brincar de enterro."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E quando um povo chega a esse ponto, acontece uma coisa perigosa. Ele para de perguntar o que é verdadeiro. Passa a perguntar apenas quem pode salvá-lo."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Guarde isso. Vai importar."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Mas o reino já estava doente muito antes da Febre. As Sete Coroas tinham sido costuradas umas nas outras com espada e casamento, e a costura nunca fechou. O norte ainda brindava aos onze mortos do Vale do Sal. O sul ainda contava moedas enquanto fingia não lembrar. E entre os dois, sobre o abismo, havia uma única ponte. Quem a guardasse guardava o reino."
+    },
+    {
+     "tipo": "texto",
+     "texto": "No extremo norte do reino, onde a estrada do centro encontra os fiordes, havia uma fortaleza pequena chamada Passo de Vel. Nada de grandioso: muralhas grossas, uma torre, um salão de pedra e uma ponte. Mas era a única ponte entre o norte e o centro, e por isso todo mundo, um dia, precisava passar por ela. Seu senhor se chamava Pierre. O nome quer dizer pedra, e ele fazia jus a ele: firme, pesado, difícil de mover. Era um homem justo, o que naquele tempo era quase um defeito."
+    },
+    {
+     "tipo": "texto",
+     "texto": "É ali que você está, na noite em que esta história começa. Você é {o primeiro filho|a primeira filha} de Pierre e de Aveline. Tem dezenove anos. Ainda não sabe quem é. Mas já carrega um segredo que nunca contou a ninguém."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Eu sei qual é. Você também sabe."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Vamos descobrir juntos o que você vai fazer com ele."
+    }
+   ],
+   "narrador": "Nikola"
+  },
+  {
+   "id": "cap1",
+   "titulo": "Capítulo 1 — A última colheita",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "A tarde é de vento e sol frio, e Elian está trapaceando."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você sabe que ele está trapaceando porque largou antes do sinal, porque cortou caminho pelo pomar, e porque está rindo alto demais para quem acha que está ganhando honestamente. Os dois cavalos disparam pela trilha que desce até o rio, levantando folhas secas, e por alguns minutos não existe guerra, nem Febre, nem nada. Só o vento no rosto e a risada do seu irmão à frente."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você é melhor cavaleiro. Os dois sabem disso. Na última curva, antes da ponte, dá para alcançá-lo."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d01_corrida",
+     "variavel": "corrida",
+     "pergunta": "Na última curva",
+     "peso": "pequena",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "ganhou",
+       "frase_livro": "Na última curva, você acelera e passa por ele. Elian precisa aprender que trapaça não funciona.",
+       "consequencia": [
+        "Elian fica emburrado por uma hora inteira. Depois, enquanto escovam os cavalos, admite sem olhar para você: — Eu mereci."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": 0
+        }
+       },
+       "texto": "Você acelera e ganha. Ele precisa aprender que trapaça não funciona."
+      },
+      {
+       "id": "deixou",
+       "frase_livro": "Na última curva, você segura o cavalo e deixa que ele ganhe. Ele anda precisando de uma vitória.",
+       "consequencia": [
+        "Elian comemora com os braços para o alto, como se tivesse vencido um torneio. À noite, já deitado, pergunta baixinho no escuro: — Você deixou, não foi?"
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": 1
+        }
+       },
+       "texto": "Você segura o cavalo e deixa que ele ganhe. Ele anda precisando de uma vitória."
+      },
+      {
+       "id": "empatou",
+       "frase_livro": "Na última curva, você emparelha com ele, e os dois cruzam juntos. Ninguém ganha, ninguém perde.",
+       "consequencia": [
+        "Elian olha para você de lado, desconfiado. — Você ficou com pena de mim. — Não é uma pergunta."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": 0
+        }
+       },
+       "texto": "Você emparelha e cruza junto com ele. Ninguém ganha, ninguém perde."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Elian percebe tudo. Se ganhar, ele fica emburrado por uma hora e depois admite que mereceu. Se você deixar, ele comemora, mas à noite pergunta baixinho: \"Você deixou, não foi?\" Se empatar, ele acha que você está com pena dele. Nenhuma reação é boa ou ruim. Todas ficam.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Vocês voltam para o castelo a pé, puxando os cavalos, e Elian imita Sir Bram contando a história da Batalha do Vau Vermelho, com a voz grossa e o peito estufado. \"E então derrubei onze homens! Doze! Com uma mão só! A outra estava segurando meu almoço!\" Você ri até doer a barriga. Faz tanto tempo que não ri assim que o riso sai meio enferrujado."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Perto do portão, ele fica sério de repente."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Ela ia gostar de hoje — diz. Não precisa dizer quem."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você não responde. Ele não espera resposta."
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Vocês passam pela forja no caminho de volta, porque sempre passaram. O cheiro de carvão e de ferro quente sai pela porta aberta e se mistura ao frio da tarde, e lá dentro, de costas, com o cabelo preso de qualquer jeito e as mangas arregaçadas até o ombro, está Elin."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Vocês cresceram juntos. Ela te ensinou a subir no telhado do estábulo e te deixou cair de lá na primeira vez, de propósito, para você aprender. Quando sua mãe morreu, ela não disse nada bonito. Apareceu na sua janela de madrugada com pão quente roubado da cozinha e ficou sentada no parapeito até amanhecer, falando de qualquer coisa, menos daquilo."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ela ouve os cavalos, se vira e sorri. O sorriso dela chega antes dela, sempre chegou."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Eu sabia que era você. Ninguém mais deixa o Elian ganhar."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Elian protesta. Ela o ignora, limpa as mãos no avental de couro e tira do bolso uma coisa pequena, embrulhada num pedaço de pano."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Seu pai me trouxe faz um mês. Disse que estava quebrado desde... — Ela não termina. Não precisa. — Ficou pronto hoje."
+    },
+    {
+     "tipo": "texto",
+     "texto": "É o broche da sua mãe. O de prata, em forma de folha, que ela usava em todas as festas da colheita. O fecho tinha quebrado no dia em que ela caiu doente, e ninguém teve coragem de mandar consertar. Agora está inteiro. Elian fica muito quieto."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você segura o broche, e ele é mais leve do que você lembrava. Elin olha para as suas mãos, e depois para o seu rosto, e diz, num tom leve demais para ser leve:"
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Hoje tem festa. Se você usar isso, eu vou saber que veio por causa dela. Se dançar comigo, vou saber que veio um pouco por minha causa também."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Elian, de repente, descobre que precisa muito levar os cavalos para o estábulo."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você fica. O fogo da forja estala. E acontece aquela coisa que vem acontecendo há dez meses, sempre que alguém chega perto demais: você se vê de fora. Como se estivesse num canto da forja, olhando para {um rapaz parado|uma moça parada} diante de uma moça que gosta dele, e {esse rapaz|essa moça} não sentisse nada. Ou sentisse tanto que não coubesse. Você nunca sabe qual dos dois."
+    },
+    {
+     "tipo": "decisao",
+     "id": "e01_elin_convite",
+     "variavel": "elin_convite",
+     "pergunta": "O que você responde a Elin?",
+     "peso": "grande",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "danca",
+       "frase_livro": "— Guarda uma dança para mim — você diz a Elin.",
+       "consequencia": [
+        "Ela fica vermelha até as orelhas e diz que vai pensar, o que, vindo dela, sempre quis dizer sim."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elin": 1
+        }
+       },
+       "texto": "\"Guarda uma dança para mim.\"",
+       "nota_roteiro": "Você tenta. E não sabe se tem o que oferecer."
+      },
+      {
+       "id": "piada",
+       "frase_livro": "Você faz uma piada sobre os pés dela, como sempre fez, e muda de assunto.",
+       "consequencia": [
+        "Elin ri. O riso termina um segundo antes do que deveria."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elin": 0
+        }
+       },
+       "texto": "Faz uma piada sobre os pés dela, como sempre fez, e muda de assunto.",
+       "nota_roteiro": "Você a protege de uma resposta que ainda não tem. E ela percebe."
+      },
+      {
+       "id": "meia_verdade",
+       "frase_livro": "— Eu não sei se vou à festa — você diz. — Não ando sendo boa companhia.",
+       "consequencia": [
+        "Elin segura o seu pulso por um instante, com a mão ainda quente da forja. — Então vem mesmo assim. Eu não preciso de boa companhia."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elin": 1
+        },
+        "medidas": {
+         "abertura": 1
+        }
+       },
+       "texto": "\"Eu não sei se vou à festa. Não ando sendo boa companhia.\"",
+       "nota_roteiro": "Uma verdade pela metade. A primeira porta entreaberta."
+      },
+      {
+       "id": "fugiu",
+       "frase_livro": "Você agradece pelo broche e vai embora, sem responder à outra pergunta.",
+       "consequencia": [
+        "Você sabe, sem olhar para trás, que ela fica parada na porta da forja até você virar a esquina."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elin": -1
+        }
+       },
+       "texto": "Agradece pelo broche e vai embora, sem responder à outra pergunta.",
+       "nota_roteiro": "Você foge. E chama isso de respeito."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Elin sorri em todas as respostas. Só os olhos mudam. Se ele pede a dança, ela fica vermelha e diz que vai pensar, o que quer dizer sim. Se ele brinca, ela ri, e o riso termina um segundo antes do que deveria. Se ele diz a verdade pela metade, ela segura o pulso dele por um instante e diz: \"Então vem mesmo assim. Eu não preciso de boa companhia.\" Se ele vai embora, ela fica parada na porta da forja até ele virar a esquina, e ele sabe disso sem olhar para trás.*"
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "A festa da colheita sempre foi a noite mais barulhenta do ano no Passo de Vel. Você se lembra de quando era pequeno e o salão parecia não caber de tanta gente: lavradores com as mãos ainda sujas de terra, soldados cantando fora do tom, e sua mãe, Aveline, rindo alto demais para uma senhora, enquanto seu pai fingia que se importava com isso. Ela tinha uma risada que começava baixa e terminava num ronco, e ela tinha vergonha do ronco, e era justamente o ronco que fazia todo mundo rir junto."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Este ano, o salão está pela metade."
+    },
+    {
+     "tipo": "texto",
+     "texto": "A colheita foi magra. Metade dos homens está na guerra, e a outra metade tem medo de se juntar em lugar fechado por causa da Febre. As tochas foram acesas assim mesmo, porque seu pai disse que uma casa que para de festejar já começou a morrer."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E a cadeira da sua mãe continua vazia na cabeceira da mesa."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você olha para ela e, sem querer, a lembrança vem. Não a lembrança inteira. Só um pedaço. Uma porta de madeira escura. A sua mão parada na maçaneta. Uma voz do outro lado, fraca, dizendo o seu nome."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você desvia os olhos da cadeira. Bebe um gole de vinho. A lembrança vai embora, como sempre vai, quando você não deixa ela terminar."
+    },
+    {
+     "tipo": "marca",
+     "marca": "ferida",
+     "texto": "*Primeiro fragmento da porta. O jogador ainda não sabe o que significa.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "O salão tem três mesas. Na principal, seu pai, com o lugar de honra à direita dele vazio, esperando {o herdeiro|a herdeira}. Na mesa dos soldados, Elian, que preferiu ficar com os amigos e já está contando a história da corrida, na versão em que ele ganhou sem trapacear. E no fundo, na mesa dos criados, de costas para todos, Kellan."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d02_lugar",
+     "variavel": "lugar_festa",
+     "pergunta": "Onde você se senta?",
+     "peso": "pequena",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "pai",
+       "frase_livro": "Você se senta no lugar de honra, ao lado do seu pai. É o seu dever, e ele precisa ver que pode contar com você.",
+       "consequencia": [
+        "Do lugar de honra, você ouve Mestre Julius falar baixinho com seu pai sobre a guerra: as casas do sul, os impostos atrasados, a ponte. Seu pai responde pouco. Julius sorri muito."
+       ],
+       "efeitos": {
+        "casa": {
+         "muralhas": 1
+        }
+       },
+       "texto": "No lugar de honra, ao lado do seu pai. É o seu dever, e ele precisa ver que pode contar com você."
+      },
+      {
+       "id": "soldados",
+       "frase_livro": "Você se senta com Elian e os soldados. Era dia de rir, e seu irmão precisava de você por perto.",
+       "consequencia": [
+        "Entre uma caneca e outra, um soldado conta um boato que veio do centro: um curandeiro que faz milagres, que toca os doentes e eles se levantam. Todos riem. Ninguém acredita. Todos querem acreditar."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": 1
+        }
+       },
+       "texto": "Com Elian e os soldados. Hoje é dia de rir, e seu irmão precisa de você por perto."
+      },
+      {
+       "id": "kellan",
+       "frase_livro": "Você se senta na mesa dos criados, ao lado de Kellan. Ninguém nunca se sentava com ele.",
+       "consequencia": [
+        "Kellan não agradece. Só empurra o pão na sua direção. Depois de um tempo, diz baixo: — Seu pai olha pra porta a noite toda. Ele está com medo de alguma coisa.",
+        "Na mesa principal, os vassalos comentam. Seu pai percebe onde você está, e não diz nada."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "kellan": 1
+        },
+        "casa": {
+         "salao": 1
+        }
+       },
+       "texto": "Na mesa dos criados, ao lado de Kellan. Ninguém nunca se senta com ele."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Cada lugar mostra outra parte da festa e muda o que o jogador ouve. Ao lado do pai, ouve Julius falar baixinho sobre a guerra. Com os soldados, ouve um boato sobre um curandeiro milagroso no centro. Com Kellan, ouve dele uma verdade que ninguém diz: \"Seu pai olha pra porta a noite toda. Ele está com medo de alguma coisa.\" Sentar com Kellan também faz os vassalos comentarem, e seu pai percebe.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você olha em volta. Ali está Sir Bram Grey, o velho cavaleiro, contando a história do Vau Vermelho. Hoje foram onze homens. No ano passado, nove. Todos riem. Você percebe, pela primeira vez, que ele nunca conta o final da história."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ali está Sabine Varn, a conselheira do seu pai, servindo o vinho ela mesma, porque diz que criado nenhum sabe a medida certa. Ela sorri para todos. Mas, de tempos em tempos, os olhos dela vão até a porta."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E ali está Mestre Julius Marlowe, o tesoureiro, que serve a sua família desde antes de você nascer. Foi ele quem te ensinou a contar moedas, a ler mapas e a perceber quando um mercador está mentindo. Quando sua mãe morreu e seu pai se trancou no escritório por uma semana, foi Julius quem se sentou com você à noite e não disse nada, só ficou. Ele ergue a taça para você, com aquele sorriso gentil de sempre. Se alguém te perguntasse em quem você confia neste castelo, o nome dele viria antes de quase todos."
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "No meio da festa, quando a música fica mais alta, Kellan se aproxima. Para ao seu lado como quem só vai pegar mais pão."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Kellan tem vinte e dois anos e os mesmos olhos do seu pai. É filho de uma lavadeira que morreu quando ele tinha seis anos. Seu pai deu a ele teto, comida e treinamento com a espada. Só nunca deu o nome. Os vassalos mais velhos ainda torcem o nariz para bastardos, e seu pai sabe que reconhecer Kellan agora, em plena guerra, faria alguns deles questionarem a herança. Talvez até trocarem de lado."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Ele te escuta — diz Kellan, sem olhar para você. — Uma palavra sua e eu sento naquela mesa. Não peço terra. Não peço herança. Só quero que, quando eu morrer nessa guerra, digam o nome certo no meu enterro."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ele espera. Você sente que, atrás da voz firme, tem um menino de seis anos esperando alguém vir buscá-lo. Mas também sabe o que um pedido desses, feito na hora errada, pode custar ao seu pai."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d03_kellan_pedido",
+     "variavel": "kellan_pedido",
+     "pergunta": "O que você faz?",
+     "peso": "grande",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "publico",
+       "frase_livro": "Você vai até seu pai, na frente de todos, e pede por Kellan. Ele tinha esperado a vida inteira. Mais uma noite seria crueldade.",
+       "consequencia": [
+        "O salão silencia. Seu pai olha para você, depois para os vassalos, depois para Kellan, parado no fundo. — Falaremos disso depois — ele diz, e a voz não é dura, mas é final. Kellan sai do salão sem terminar o vinho. Mais tarde, você o encontra no estábulo, e ele diz só: — Ninguém nunca tinha feito isso por mim."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "kellan": 2,
+         "pai": -1
+        }
+       },
+       "texto": "Vai até seu pai agora, na frente de todos, e pede por ele. Kellan esperou a vida inteira. Mais uma noite seria crueldade.",
+       "nota_roteiro": "Honra Kellan, mas põe seu pai contra a parede diante dos vassalos."
+      },
+      {
+       "id": "promessa",
+       "frase_livro": "Você promete falar com seu pai em particular, longe dos vassalos, quando ele estiver mais calmo.",
+       "consequencia": [
+        "Kellan concorda com a cabeça, devagar, como quem já ouviu promessas antes. — Quando ele estiver mais calmo — repete. E volta para a mesa dos criados."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "kellan": 0
+        },
+        "flags": {
+         "promessa_kellan_pendente": true
+        }
+       },
+       "texto": "Promete falar com seu pai em particular, longe dos vassalos, quando ele estiver mais calmo.",
+       "nota_roteiro": "Prudente, mas o momento certo pode nunca chegar."
+      },
+      {
+       "id": "ele_mesmo",
+       "frase_livro": "Você diz a Kellan que isso ele mesmo precisa pedir, olhando nos olhos do pai. Um lugar que outro consegue por você nunca é seu de verdade.",
+       "consequencia": [
+        "Kellan fica em silêncio por um tempo longo. — Fácil falar, pra quem nasceu com o nome — ele diz, e se afasta. Mas, no fim da festa, você o vê parado a três passos do seu pai, sem coragem de dar o último."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "kellan": -1
+        }
+       },
+       "texto": "Diz que isso ele mesmo precisa pedir, olhando nos olhos do pai. Um lugar que outro conseguiu por você nunca é seu de verdade.",
+       "nota_roteiro": "Honesto e justo, mas ele ouve como um não."
+      },
+      {
+       "id": "lugar",
+       "frase_livro": "Você oferece a Kellan o seu próprio lugar à mesa naquela noite.",
+       "consequencia": [
+        "Kellan se senta no lugar de honra. Por um minuto inteiro, ninguém respira. Seu pai olha para ele, depois para você, e você não sabe dizer se o que vê no rosto dele é raiva ou orgulho. Os vassalos, sim, sabem o que estão vendo: um desafio."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "kellan": 2,
+         "pai": -1
+        },
+        "casa": {
+         "salao": 1
+        }
+       },
+       "texto": "Oferece a ele o seu próprio lugar à mesa esta noite.",
+       "nota_roteiro": "Generoso, mas você se diminui diante de todos, e seu pai vai ler isso como desafio."
+      }
+     ]
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Tarde da noite, quando os músicos já tocam mais devagar e metade do salão canta fora do tom, Elin aparece ao seu lado. Está com um vestido verde-escuro que você nunca viu, e o cabelo, pela primeira vez na vida, solto."
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se o jogador pediu a dança ou disse a verdade pela metade, ela estende a mão sem dizer nada. Se brincou ou fugiu, ela pega uma taça da mesa e diz: \"Vim cobrar a dança que você não prometeu.\" Em qualquer caso, vocês dançam.*"
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "elin_convite",
+      "em": [
+       "danca",
+       "meia_verdade"
+      ]
+     },
+     "texto": "Ela estende a mão sem dizer nada. Você a segue até o meio do salão."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "elin_convite",
+      "em": [
+       "piada",
+       "fugiu"
+      ]
+     },
+     "texto": "Ela pega uma taça da mesa, toma um gole e diz: — Vim cobrar a dança que você não prometeu. — E não espera resposta."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você dança mal. Ela dança pior, e ri disso, e a risada dela é a única coisa no salão que não está pela metade. A mão dela está quente na sua. Ela cheira a carvão e a sabão, e tem uma cicatriz pequena no polegar que você lembra de quando ela tinha oito anos. Você deveria estar feliz. Qualquer pessoa estaria."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E então, por cima do ombro dela, você vê a cadeira vazia na cabeceira da mesa."
+    },
+    {
+     "tipo": "texto",
+     "texto": "O salão fica longe. A música fica longe. Você está dançando com Elin e, ao mesmo tempo, está diante de uma porta de madeira escura, com a mão parada na maçaneta, e pensa, com uma clareza que dói: *se eu não entrei por ela, por que entraria por você?* Você vai falhar. Uma hora, quando ela precisar, você vai ficar parado do lado de fora. E ela vai chamar o seu nome, e você não vai entrar."
+    },
+    {
+     "tipo": "texto",
+     "texto": "A música termina. Vocês param. Elin não solta sua mão."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Vem comigo lá fora um minuto — ela diz."
+    },
+    {
+     "tipo": "texto",
+     "texto": "No pátio, sob as tochas, com o vento do norte batendo nas muralhas, ela fala depressa, como quem decorou e tem medo de esquecer."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Meu pai quer que eu vá para o sul na primavera. Tem um primo dele em Meridia, um mercador, que precisa de quem saiba trabalhar o ferro. Eu disse que ia pensar. — Ela respira. — Eu fico, se você me pedir. Só isso. Eu não preciso de promessa. Só preciso saber se tem algum motivo pra ficar."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você olha para ela. Tudo o que você queria dizer está ali, inteiro, na sua boca. E, por baixo, a certeza fria de que você não é alguém em quem se pode apoiar o peso de uma vida."
+    },
+    {
+     "tipo": "decisao",
+     "id": "e02_elin_despedida",
+     "variavel": "elin_despedida",
+     "pergunta": "O que você diz a Elin?",
+     "peso": "grande",
+     "tempo_segundos": null,
+     "mede_hesitacao": true,
+     "opcoes": [
+      {
+       "id": "vai",
+       "frase_livro": "— Vai — você diz a Elin. — Você merece mais do que este lugar.",
+       "consequencia": [
+        "Ela olha para você por um longo tempo, como quem procura alguma coisa e não encontra. — Está bem — diz. E entra de volta no salão, sem pressa, de cabeça erguida."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elin": -1
+        }
+       },
+       "texto": "\"Vai. Você merece mais do que este lugar.\"",
+       "nota_roteiro": "Parece generosidade. É medo vestido de generosidade, e talvez ela saiba."
+      },
+      {
+       "id": "mentira",
+       "frase_livro": "— Eu não sinto o mesmo — você mente.",
+       "consequencia": [
+        "— Está bem — ela diz, com a voz firme demais. E vai embora pelo portão da vila, sem olhar para trás. Funciona. Você vai carregar isso."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elin": -2
+        },
+        "casa": {
+         "rachaduras": 1
+        }
+       },
+       "texto": "\"Eu não sinto o mesmo.\"",
+       "nota_roteiro": "Uma mentira para que ela vá sem olhar para trás. Funciona. E você vai carregar isso."
+      },
+      {
+       "id": "meia_verdade",
+       "frase_livro": "— Tem coisas em mim que eu não quero que você carregue — você diz. — Não é você. Sou eu.",
+       "consequencia": [
+        "Ela fica em silêncio. Depois encosta a testa no seu peito, só por um instante, e diz baixinho: — Quando você souber carregar, me procura."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elin": 1
+        },
+        "medidas": {
+         "abertura": 1
+        }
+       },
+       "texto": "\"Tem coisas em mim que eu não quero que você carregue. Não é você. Sou eu.\"",
+       "nota_roteiro": "Uma verdade pela metade. Dói nos dois, mas é a primeira vez que você deixa alguém ver a rachadura."
+      },
+      {
+       "id": "silencio",
+       "frase_livro": "Você não diz nada. Beija a testa dela, como seu pai beija a sua, e volta para o salão.",
+       "consequencia": [
+        "Ela fica sozinha no pátio, sob as tochas, com a mão na testa onde você a beijou. Vai passar a primavera inteira tentando entender."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elin": 0
+        }
+       },
+       "texto": "Você não diz nada. Beija a testa dela, como seu pai beija a sua, e volta para o salão.",
+       "nota_roteiro": "Você entrega carinho no lugar de uma resposta. Ela vai passar a primavera inteira tentando entender."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Em nenhuma das respostas ela chora na frente dele. Se ele mente, ela diz \"Está bem\" com a voz firme demais e vai embora pelo portão da vila. Se ele diz a verdade pela metade, ela fica em silêncio, depois encosta a testa no peito dele por um instante e diz: \"Quando você souber carregar, me procura.\" O jogo soma abertura só nessa resposta. Seja qual for a escolha, é a última vez que eles se falam antes do fogo.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "A festa termina tarde. Seu pai faz um sinal com a cabeça, e você o segue até as muralhas."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Lá em cima, o vento do norte corta como faca. Por um tempo, ele não diz nada."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Sua mãe gostava daqui — ele diz, finalmente. — Dizia que daqui dava pra ver o mundo inteiro chegando. Eu dizia que era exatamente por isso que eu odiava."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ele ri baixo, e a risada termina num suspiro."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Eu não estava aqui quando ela piorou. Estava na fronteira, tentando segurar a ponte. Quando cheguei, ela já não me reconhecia. — Ele não olha para você. — Mas você estava. Ficou com ela naquela última noite. Ela chamou por você, não chamou? Me diz que ela não ficou sozinha."
+    },
+    {
+     "tipo": "texto",
+     "texto": "O vento para. Você sente a maçaneta fria na mão, como se estivesse lá de novo."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d04_resposta_pai",
+     "variavel": "resposta_pai",
+     "pergunta": "O que você diz ao seu pai?",
+     "peso": "grande",
+     "tempo_segundos": null,
+     "mede_hesitacao": true,
+     "opcoes": [
+      {
+       "id": "mentira",
+       "frase_livro": "— Ela não ficou sozinha — você diz. — Eu estava lá.",
+       "consequencia": [
+        "Seu pai fecha os olhos. Os ombros dele descem, como se tivessem largado um peso carregado por meses. — Obrigado — ele diz. Você sente a mentira assentar no peito, quente e pesada, como uma pedra que acabou de ser colocada."
+       ],
+       "efeitos": {
+        "flags": {
+         "ferida_mentiu_pai": true
+        },
+        "casa": {
+         "rachaduras": 1
+        }
+       },
+       "texto": "\"Ela não ficou sozinha. Eu estava lá.\"",
+       "nota_roteiro": "Você dá a ele a paz que ele precisa. E repete a mentira."
+      },
+      {
+       "id": "verdade",
+       "frase_livro": "— Ela chamou — você diz. — E eu tive medo de entrar.",
+       "consequencia": [
+        "Seu pai não diz nada por muito tempo. O vento volta a soprar. Quando ele finalmente olha para você, não há raiva no rosto dele. Há uma dor nova, que ele não tinha um minuto antes. — Você tinha dezoito anos — ele diz, baixo. E não diz mais nada."
+       ],
+       "efeitos": {
+        "flags": {
+         "ferida_confessou": true
+        },
+        "casa": {
+         "biblioteca": 1
+        }
+       },
+       "texto": "\"Ela chamou. E eu tive medo de entrar.\"",
+       "nota_roteiro": "A verdade, enfim. Mas você tira dele o único consolo que ele tinha, na véspera da guerra."
+      },
+      {
+       "id": "desvio",
+       "frase_livro": "— Ela falou de você até o fim — você diz. Não é verdade, nem mentira.",
+       "consequencia": [
+        "Seu pai aceita. Talvez porque precise aceitar. Ele aperta seu ombro e olha para o norte, onde a ponte some na escuridão."
+       ],
+       "efeitos": {
+        "casa": {
+         "rachaduras": 1
+        }
+       },
+       "texto": "\"Ela falou de você até o fim.\"",
+       "nota_roteiro": "Nem verdade nem mentira: você desvia, e ele aceita."
+      },
+      {
+       "id": "silencio",
+       "frase_livro": "Você não consegue responder. Só apoia a mão no ombro dele.",
+       "consequencia": [
+        "Seu pai cobre a sua mão com a dele. Fica assim por um tempo. Você não sabe o que ele entendeu do seu silêncio. Talvez tudo. Talvez nada."
+       ],
+       "efeitos": {},
+       "texto": "Você não consegue responder. Só apoia a mão no ombro dele."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Essa escolha é a primeira grande medição da ferida. O jogo registra se o jogador protegeu o pai, protegeu a própria imagem, ou disse a verdade a um custo alto.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Seu pai respira fundo, seja qual for a resposta. Depois tira de dentro do casaco uma folha de pergaminho dobrada, amarelada, rasgada ao meio, com uma borda irregular de um lado, como se alguém tivesse arrancado a outra metade com pressa. Está selada com cera negra."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Isso veio de Santa Vigília, há muitos anos. Eu jurei que ia guardar. Agora tem gente procurando por ela, e eu não sei mais em quem confiar neste castelo. — Ele coloca a folha nas suas mãos. — Se eu cair, leve isso para a ilha. Entregue ao Irmão Nikola, e a mais ninguém. E não leia. Algumas coisas pesam mais do que parecem."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ele beija sua testa, como fazia quando você tinha medo de trovão, e desce as escadas sem olhar para trás."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você fica {sozinho|sozinha} com o vento e a folha. \"Não sei mais em quem confiar neste castelo.\" A frase fica girando. Se seu pai não sabe, você também não sabe. E a cera é tão fina."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d05_folha",
+     "variavel": "folha",
+     "pergunta": "O que você faz com a folha?",
+     "peso": "grande",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "leu",
+       "frase_livro": "Você rompe o selo. Se havia gente perigosa atrás daquilo, precisava saber o que estava carregando. A cera se parte com um estalo pequeno demais para o que significa.",
+       "consequencia": [
+        "A letra é antiga, fina, quase apagada. A folha foi rasgada bem no meio de uma frase, e só sobra a primeira metade:",
+        "*\"Virá um que cura, e as multidões o chamarão de luz...\"*",
+        "Você lê duas vezes. Soa como esperança. Dobra a folha de novo e a guarda na gaveta da escrivaninha do seu pai, sob o mapa da ponte, onde ninguém procuraria."
+       ],
+       "efeitos": {
+        "flags": {
+         "leu_folha": true
+        },
+        "casa": {
+         "biblioteca": 1
+        }
+       },
+       "texto": "Rompe o selo e lê. Se tem gente perigosa atrás disso, você precisa saber o que está carregando.",
+       "nota_roteiro": "Você ganha conhecimento e quebra a confiança do seu pai."
+      },
+      {
+       "id": "guardou",
+       "frase_livro": "Você guarda a folha sem abrir, como ele pediu. Durante dias, ia sentir o peso dela sem saber o que pesava.",
+       "consequencia": [
+        "Você guarda a folha na gaveta da escrivaninha do seu pai, sob o mapa da ponte, onde ninguém procuraria. A cera continua inteira."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "pai": 1
+        }
+       },
+       "texto": "Guarda sem abrir, como ele pediu.",
+       "nota_roteiro": "Lealdade. Mas você vai carregar algo perigoso às cegas."
+      },
+      {
+       "id": "julius",
+       "frase_livro": "Você leva a folha a Mestre Julius. Ele sempre soube o que fazer. Escuta tudo com atenção, sem interromper, e o conselho que te dá é bom, carinhoso e certeiro.",
+       "consequencia": [
+        "Julius segura a folha nas mãos por um momento, sem abrir. — Seu pai fez bem em confiar em você — ele diz. — Não leia. Guarde na escrivaninha dele, sob o mapa da ponte. É o último lugar onde alguém procuraria. — Ele devolve a folha e aperta seu ombro, com aquele sorriso gentil de sempre. Você sai do quarto dele mais leve."
+       ],
+       "efeitos": {
+        "flags": {
+         "julius_sabe_folha": true
+        },
+        "casa": {
+         "salao": 1
+        }
+       },
+       "texto": "Leva a Mestre Julius e pede conselho. Ele sempre soube o que fazer.",
+       "nota_roteiro": "Parece a escolha mais sensata. Seu pai disse que não sabia em quem confiar, mas Julius é Julius."
+      },
+      {
+       "id": "escondeu",
+       "frase_livro": "Você esconde a folha no oco da velha árvore do pomar, onde escondia coisas quando era criança, e não conta a ninguém.",
+       "consequencia": [
+        "O pomar está escuro e frio. Você enfia a folha no oco do tronco, o mesmo onde guardava pedras bonitas e cartas que nunca mandou, e cobre com folhas secas. Ninguém viu. Você tem certeza de que ninguém viu."
+       ],
+       "efeitos": {
+        "casa": {
+         "muralhas": 1
+        }
+       },
+       "texto": "Esconde a folha num lugar só seu, fora do castelo, e não conta a ninguém.",
+       "nota_roteiro": "Prudente e independente, mas se algo acontecer com você, ela se perde."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Consequências escondidas: quem lê encontra só metade de um verso, porque a folha foi rasgada no meio da frase: \"Virá um que cura, e as multidões o chamarão de luz...\" Soa como esperança. Quando Soren aparecer curando, quem leu vai querer confiar nele, e é exatamente isso que o jogo quer testar. A outra metade foi arrancada anos atrás por alguém do castelo, e só aparece no Ato 4. Quem leva a Julius recebe dele um conselho excelente e carinhoso, e sem saber confirma ao traidor onde a folha está. O ataque vem naquela mesma noite. O jogador só vai entender isso no Ato 4. Quem esconde fora do castelo salva a folha do fogo, mas precisa voltar para buscá-la.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Quando você desce, o corredor está escuro. Sabine Varn está parada perto da porta do escritório do seu pai."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Vim buscar as taças — ela diz, rápido demais."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ela sorri e vai embora. Ninguém bebeu no escritório esta noite. E ela estava chorando: os olhos estão vermelhos."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d06_sabine_corredor",
+     "variavel": "sabine_corredor",
+     "pergunta": "O que você faz?",
+     "peso": "pequena",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "contou_pai",
+       "frase_livro": "Você conta ao seu pai, naquela mesma hora, o que viu no corredor.",
+       "consequencia": [
+        "Seu pai escuta sem mudar de expressão. — Sabine está comigo há vinte anos — ele diz. — Vou falar com ela amanhã. — Amanhã. Você não sabe ainda, mas não vai haver amanhã para essa conversa."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "sabine": -1
+        }
+       },
+       "texto": "Conta ao seu pai agora mesmo.",
+       "nota_roteiro": "Se ela for inocente, você destrói vinte anos de confiança por uma suspeita."
+      },
+      {
+       "id": "foi_atras",
+       "frase_livro": "Você vai atrás de Sabine e pergunta o que está acontecendo.",
+       "consequencia": [
+        "Você a alcança na escada. Ela se vira, e por um momento parece que vai desabar. — Eles estão com o meu filho... — ela começa. E para. Passos no andar de cima. Ela enxuga o rosto depressa. Os passos chegam: é Mestre Julius, com uma vela na mão. — Ainda acordados? — ele pergunta, gentil. Sabine vai embora sem dizer mais nada."
+       ],
+       "efeitos": {
+        "flags": {
+         "sabine_quase_confessou": true
+        },
+        "casa": {
+         "biblioteca": 1
+        }
+       },
+       "texto": "Vai atrás dela e pergunta o que está acontecendo.",
+       "nota_roteiro": "Direto e humano, mas você a coloca contra a parede."
+      },
+      {
+       "id": "julius",
+       "frase_livro": "Você comenta com Julius o que viu, para ele ficar de olho em Sabine.",
+       "consequencia": [
+        "Julius escuta com atenção, as sobrancelhas franzidas. — Você fez bem em me contar — ele diz. — Deixe comigo. — E agradece. Agradece muito."
+       ],
+       "efeitos": {
+        "flags": {
+         "julius_sabe_sabine": true
+        }
+       },
+       "texto": "Comenta com Julius, para ele ficar de olho.",
+       "nota_roteiro": "Discreto e sensato. E Julius agradece muito a informação."
+      },
+      {
+       "id": "nada",
+       "frase_livro": "Você não faz nada. Todo mundo estava nervoso com a guerra.",
+       "consequencia": [
+        "Você volta para o quarto. Demora a dormir. Os olhos vermelhos de Sabine ficam no escuro com você."
+       ],
+       "efeitos": {},
+       "texto": "Não faz nada. Todo mundo está nervoso com a guerra.",
+       "nota_roteiro": "Você confia. Ou prefere não saber."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se o jogador vai atrás de Sabine, ela quase confessa: \"Eles estão com o meu filho...\", e para no meio da frase quando ouve passos. Os passos são de Julius.*"
+    },
+    {
+     "tipo": "marca",
+     "marca": "pista",
+     "texto": "*Sabine no corredor, com os olhos vermelhos, sem motivo para estar ali.*"
+    }
+   ]
+  },
+  {
+   "id": "cap2",
+   "titulo": "Capítulo 2 — A noite em que o rio entrou",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Você acorda com o sino."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Não é o sino das horas, que bate devagar. É o outro, o que você só ouviu uma vez na vida, quando era criança e um incêndio pegou o celeiro. Ele bate rápido, desesperado, sem ritmo. Alguém lá em cima está puxando a corda com o corpo inteiro."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Depois vêm os gritos."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você corre até a janela. O pátio está cheio de sombras e tochas. Homens armados, dezenas deles, já estão *dentro* das muralhas. Os portões continuam fechados. Ninguém tocou o alarme da ponte. Eles simplesmente apareceram, como se tivessem brotado da terra."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Nas capas, a serpente dourada da Casa Morvane, os senhores do sul. Não faz sentido. Os Morvane estão a semanas de distância. Seu pai nunca teve briga com eles."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Não há tempo para pensar nisso."
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Nota de jogo: a partir daqui, as decisões têm tempo. Um contador discreto aparece. O tempo que o jogador leva para escolher é registrado. Se o tempo acabar, o personagem fica paralisado, e isso também é uma resposta.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você pega a espada e sai para o corredor. A fumaça já desce pelas escadas. Lá embaixo, no pátio, aço contra aço, e a voz do seu pai gritando ordens, cada vez mais rouca. Do outro lado, a ala dos quartos está pegando fogo, e de dentro de um deles vem a voz de Elian chamando o seu nome. A porta dele emperrou."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Uma porta. Uma voz do outro lado chamando o seu nome."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Por meio segundo, você não está mais aqui. Está diante de outra porta, dez meses atrás, com a mão parada na maçaneta."
+    },
+    {
+     "tipo": "marca",
+     "marca": "ferida",
+     "texto": "*Segundo fragmento. O jogador sente o eco, mas ainda não sabe o que aconteceu naquela noite.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "E ainda há o escritório, se a folha ficou lá.",
+     "se": {
+      "var": "folha",
+      "em": [
+       "leu",
+       "guardou",
+       "julius"
+      ]
+     }
+    },
+    {
+     "tipo": "decisao",
+     "id": "d07_correu_para",
+     "variavel": "correu_para",
+     "pergunta": "Para onde você corre?",
+     "peso": "grande",
+     "tempo_segundos": 15,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "patio",
+       "frase_livro": "Você corre para o pátio. Seu pai estava lutando sozinho, e a casa inteira dependia dele.",
+       "consequencia": [
+        "Você desce as escadas de três em três. Atrás, a voz de Elian vai ficando mais longe. Mais tarde vai saber que foi Sir Bram quem arrombou a porta dele. E Elian vai lembrar quem não veio."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": -1,
+         "pai": 1
+        }
+       },
+       "texto": "Para o pátio. Seu pai está lutando sozinho, e a casa inteira depende dele."
+      },
+      {
+       "id": "elian",
+       "frase_livro": "Você corre para o quarto de Elian. Ele tinha catorze anos e estava preso no fogo.",
+       "consequencia": [
+        "A porta não abre. Você joga o ombro contra ela uma vez, duas, e na terceira a madeira cede. Elian está encolhido no canto, tossindo. Você o puxa pelas roupas, pelo braço, por onde consegue, e atravessa a fumaça carregando seu irmão. Dessa vez, você entrou.",
+        "Mas quando chega ao pátio, a luta já está quase no fim."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": 2
+        },
+        "flags": {
+         "entrou_pela_porta": true
+        }
+       },
+       "texto": "Para o quarto de Elian. Ele tem catorze anos e está preso no fogo."
+      },
+      {
+       "id": "escritorio",
+       "frase_livro": "Você corre para o escritório do seu pai, atrás da folha.",
+       "consequencia": [
+        "O escritório está cheio de fumaça. Você arranca a folha da gaveta e a enfia por dentro da camisa. E então vê: a porta da passagem secreta do rio, escondida atrás da tapeçaria, está aberta. A tranca está intacta. Ninguém a arrombou. Ela foi aberta por dentro."
+       ],
+       "efeitos": {
+        "flags": {
+         "salvou_folha": true,
+         "viu_passagem": true
+        },
+        "casa": {
+         "biblioteca": 1
+        }
+       },
+       "se": {
+        "var": "folha",
+        "em": [
+         "leu",
+         "guardou",
+         "julius"
+        ]
+       },
+       "texto": "Para o escritório, se a folha está lá. Seu pai disse que pessoas estavam atrás dela, e talvez seja por isso que eles vieram."
+      }
+     ],
+     "ao_esgotar": {
+      "id": "paralisado",
+      "frase_livro": "Você fica {parado|parada} no corredor, com a espada na mão, sem conseguir escolher. São só alguns segundos. Custam caro.",
+      "consequencia": [
+       "O tempo passa sem você. Quando seus pés finalmente obedecem, a escolha já foi feita por outros: Sir Bram passa correndo na direção do quarto de Elian, e você corre para o pátio, tarde."
+      ],
+      "efeitos": {
+       "casa": {
+        "rachaduras": 1
+       }
+      }
+     }
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Ninguém vai dizer ao jogador qual era o lugar certo, porque não há. Se vai ao quarto de Elian, arromba a porta com o ombro e o tira das chamas com as próprias mãos, e para a ferida isso pesa muito: dessa vez, você entrou. Mas chega ao pátio tarde demais para lutar ao lado do pai. Se vai ao pátio, luta com ele por alguns minutos preciosos e vê o rosto de quem o fere; Sir Bram salva Elian, e Elian vai lembrar quem não veio. Se vai ao escritório, salva a folha e encontra a porta da passagem secreta do rio aberta por dentro, com a tranca intacta.*"
+    },
+    {
+     "tipo": "marca",
+     "marca": "pista",
+     "texto": "Os invasores entraram pela passagem secreta que corre por baixo das muralhas, do lado do rio. Só a família e os servos mais antigos sabiam que ela existia. E ela foi aberta *por dentro*."
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "No caminho para o pátio, num corredor estreito, um dos invasores está caído contra a parede, com uma ferida na perna. É jovem. Mais jovem que você. Ele larga a espada assim que te vê e levanta as mãos."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Por favor — ele diz. — Por favor, eu tenho mãe."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Atrás de você, o fogo avança. À frente, seu pai grita."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d08_invasor",
+     "variavel": "invasor",
+     "pergunta": "O que você faz?",
+     "peso": "grande",
+     "tempo_segundos": 12,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "passou",
+       "frase_livro": "Você passa por ele e segue. Não havia tempo, e ele já não era ameaça.",
+       "consequencia": [
+        "Você passa por cima das pernas dele. Ele não tenta nada. Quando você olha para trás, ele ainda está lá, com as mãos para o alto, como se esperasse que alguém voltasse para decidir."
+       ],
+       "efeitos": {
+        "flags": {
+         "invasor_vivo": true
+        },
+        "casa": {
+         "masmorra": 1
+        }
+       },
+       "texto": "Passa por ele e segue. Não há tempo, e ele não é mais ameaça."
+      },
+      {
+       "id": "interrogou",
+       "frase_livro": "Você encosta a espada no pescoço dele e pergunta quem os mandou.",
+       "consequencia": [
+        "O rapaz chora. — A gente não é Morvane... deram as capas pra gente... foi um homem de dentro que abriu... — Os olhos dele reviram, e ele desmaia antes de dizer o nome. Você perdeu segundos. Não sabe ainda quanto eles vão custar."
+       ],
+       "efeitos": {
+        "flags": {
+         "invasor_vivo": true,
+         "sabe_homem_de_dentro": true
+        },
+        "casa": {
+         "biblioteca": 1
+        }
+       },
+       "texto": "Encosta a espada no pescoço dele: \"Quem mandou vocês?\"",
+       "nota_roteiro": "Você perde segundos que podem custar caro no pátio."
+      },
+      {
+       "id": "matou",
+       "frase_livro": "Você acaba com ele. Ele tinha invadido a sua casa.",
+       "consequencia": [
+        "É rápido. Mais rápido do que você imaginava que seria. Você não olha para o rosto dele. Segue em frente, e a mão que segura a espada não para de tremer até o pátio."
+       ],
+       "efeitos": {
+        "flags": {
+         "invasor_vivo": false
+        },
+        "casa": {
+         "masmorra": 1,
+         "muralhas": 1
+        }
+       },
+       "texto": "Acaba com ele. Ele invadiu sua casa. Se o deixar, ele pode se levantar e matar alguém que você ama."
+      }
+     ],
+     "ao_esgotar": {
+      "id": "paralisado",
+      "frase_livro": "Você fica olhando para o rapaz, e ele para você, e nenhum dos dois se mexe.",
+      "consequencia": [
+       "Ele aproveita a sua hesitação, se arrasta até a escada e some na fumaça. Você nunca vai saber se fez bem."
+      ],
+      "efeitos": {
+       "flags": {
+        "invasor_vivo": true
+       }
+      }
+     }
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se o jogador interroga, o rapaz chora e diz: \"A gente não é Morvane... deram as capas pra gente... foi um homem de dentro que abriu...\" e desmaia antes de dizer o nome. Se o jogador o deixa vivo, ele vai reaparecer no Ato 4, e o que ele sabe pode salvar ou condenar alguém. Se o jogador o mata, ninguém vai julgá-lo por isso. Mas o jogo registra.*"
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Seja qual for o caminho, você termina no pátio."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E é lá que você vê."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Seu pai está de joelhos perto do poço. Ainda segura a espada, mas a ponta está apoiada no chão, como uma bengala. Três homens estão mortos ao redor dele. O quarto conseguiu. Um homem alto, calmo, de capa cinza sem brasão nenhum, limpa a lâmina e se afasta sem pressa, como quem terminou um trabalho. Ele não corre. Não precisa."
+    },
+    {
+     "tipo": "marca",
+     "marca": "pista",
+     "texto": "*O homem de capa cinza não usa as cores dos Morvane. O jogador vai encontrá-lo de novo. O nome dele é Torne.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você não lembra de ter atravessado o pátio. Só lembra de estar {ajoelhado|ajoelhada} ao lado do seu pai, segurando o rosto dele com as duas mãos, e de que as suas mãos estão tremendo tanto que você mal consegue segurá-lo."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ele te reconhece. Sorri um pouco. O mesmo sorriso de quando você aprendeu a montar, caiu do cavalo e levantou sem chorar."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Eu sabia que você vinha — ele diz."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você quer dizer alguma coisa. Que vai buscar ajuda. Que ele vai ficar bem. Que sente muito por todas as vezes em que não ouviu. A voz não sai."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ele segura seu pulso com uma força que você não esperava."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Escuta. Vai aparecer gente oferecendo salvação. Muita gente. Alguns vão fazer coisas que parecem milagre. — Ele respira com dificuldade. — Não olhe para os milagres. Olhe para os frutos. Pelos frutos, não pelos prodígios. Promete."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você promete."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ele olha por cima do seu ombro, para alguma coisa que você não vê. Talvez para a muralha onde sua mãe gostava de ficar. O rosto dele fica calmo, de um jeito que você não via desde que ela morreu."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Cuida do seu irmão. E do outro também."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você só vai entender depois que ele estava falando de Kellan."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E então a mão dele afrouxa no seu pulso, e o Passo de Vel perde o seu senhor."
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "O resto da noite acontece em pedaços. Sir Bram te puxando pelo braço. Alguém gritando que a torre vai cair. Elian coberto de fuligem, olhando para o corpo do pai sem entender. Sabine chorando sem som, com as mãos sobre a boca. E Mestre Julius aparecendo pelo portão dos fundos com dois cavalos já selados."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Venham, rápido, eu preparei uma saída — ele diz. Está pálido, assustado. Como todos."
+    },
+    {
+     "tipo": "marca",
+     "marca": "pista",
+     "texto": "*Julius está completamente vestido, de botas e capa de viagem, no meio da madrugada. Os cavalos já estavam selados. E ele carrega um baú de couro que não larga.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Os invasores se reagrupam do outro lado do pátio. Vão perceber a fuga em segundos. Kellan, com a espada suja de sangue, se coloca no meio do portão."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Vão. Eu seguro eles. — Ele olha para você. — É o meu direito. Sou filho dele também."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Se ele ficar, vai morrer, quase com certeza. Se ele vier, os invasores alcançam todos vocês na estrada."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d09_kellan_portao",
+     "variavel": "kellan_portao",
+     "pergunta": "O que você faz?",
+     "peso": "grande",
+     "tempo_segundos": 12,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "aceitou",
+       "frase_livro": "— Então morra como filho dele — você diz. E deixa Kellan ficar no portão.",
+       "consequencia": [
+        "Kellan sorri. É a primeira vez que você o vê sorrir de verdade. Ele se vira para os invasores e ergue a espada, e o portão se fecha atrás de vocês."
+       ],
+       "efeitos": {
+        "flags": {
+         "kellan_ficou": true
+        },
+        "relacoes": {
+         "kellan": 2
+        }
+       },
+       "texto": "Aceita. \"Então morra como filho dele.\" Você dá a ele o que ele sempre quis, e deixa ele ficar.",
+       "nota_roteiro": "Honra o pedido dele. E talvez o mate."
+      },
+      {
+       "id": "veio",
+       "frase_livro": "— Eu já perdi um hoje — você diz. — Não vou perder outro. — E manda Kellan vir junto.",
+       "consequencia": [
+        "Kellan hesita, e obedece. Vocês fogem todos juntos, e os invasores percebem. Na estrada, os cavalos deles chegam perto demais. Sir Bram fica para trás para cobrir a retaguarda e volta com um corte fundo no braço, rindo como se não fosse nada."
+       ],
+       "efeitos": {
+        "flags": {
+         "bram_ferido": true
+        },
+        "relacoes": {
+         "kellan": 1,
+         "bram": 1
+        }
+       },
+       "texto": "Ordena que ele venha. \"Eu já perdi um hoje. Não vou perder outro.\"",
+       "nota_roteiro": "Você o salva, e arrisca todos."
+      },
+      {
+       "id": "ficou_junto",
+       "frase_livro": "Você fica com Kellan no portão e manda os outros irem.",
+       "consequencia": [
+        "Vocês dois seguram o portão até o último cavalo passar. Depois correm, feridos, pela trilha do rio, e alcançam o grupo ao amanhecer. Kellan não diz nada. Mas nunca vai esquecer que você ficou. Elian, que passou a noite sozinho na estrada sem saber se o irmão estava vivo, também não."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "kellan": 3,
+         "elian": -1
+        }
+       },
+       "texto": "Fica com ele no portão e manda os outros irem.",
+       "nota_roteiro": "Corajoso, e você deixa seu irmão de catorze anos sozinho na estrada."
+      }
+     ],
+     "ao_esgotar": {
+      "id": "paralisado",
+      "frase_livro": "Você não consegue decidir. Kellan decide por você.",
+      "consequencia": [
+       "— Vão! — ele grita, e empurra o portão. Você ainda o vê erguer a espada antes que a madeira se feche entre vocês."
+      ],
+      "efeitos": {
+       "flags": {
+        "kellan_ficou": true
+       },
+       "casa": {
+        "rachaduras": 1
+       }
+      }
+     }
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se o jogador aceita, Kellan segura o portão e reaparece dias depois, ferido e vivo, com algo diferente no olhar. Se o jogador ordena que ele venha, os invasores os perseguem e Sir Bram é ferido cobrindo a retaguarda. Se o jogador fica, os dois sobrevivem por pouco, e Kellan nunca esquece que o herdeiro ficou ao lado do bastardo. Mas Elian, sozinho com os outros na estrada, também não esquece.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Vocês fogem pelo portão dos fundos. Atrás, com um estrondo que parece o fim do mundo, a torre do Passo de Vel desaba sobre si mesma."
+    },
+    {
+     "tipo": "marca",
+     "marca": "casa",
+     "texto": "*Na tela, a casa vira ruína: a torre cai, o salão fica vazio, as muralhas rachadas. Só resta o contorno, em cinza.*"
+    }
+   ]
+  },
+  {
+   "id": "cap3",
+   "titulo": "Capítulo 3 — Cinzas na estrada",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Vocês cavalgam até os cavalos não aguentarem mais, e depois caminham."
+    },
+    {
+     "tipo": "variantes",
+     "variantes": [
+      {
+       "se": {
+        "var": "kellan_portao",
+        "em": [
+         "aceitou",
+         "paralisado"
+        ]
+       },
+       "texto": "São você, Elian, Sir Bram, Sabine e Mestre Julius. Kellan ficou no portão, e ninguém sabe se está vivo. Julius não larga o baú de couro. Bram trouxe a espada e uma garrafa. Sabine não trouxe nada além do xale, e não olha ninguém nos olhos."
+      },
+      {
+       "se": {
+        "var": "kellan_portao",
+        "em": [
+         "veio",
+         "ficou_junto"
+        ]
+       },
+       "texto": "São você, Elian, Kellan, Sir Bram, Sabine e Mestre Julius. Julius não larga o baú de couro. Bram trouxe a espada e uma garrafa. Sabine não trouxe nada além do xale, e não olha ninguém nos olhos."
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "texto": "O plano é o único possível: seguir para o oeste até a costa e atravessar para Santa Vigília, como seu pai pediu. Foi Julius quem traçou a rota no mapa, com a calma de sempre, e você se sentiu {grato|grata} por alguém ainda saber o que fazer."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "folha",
+      "em": [
+       "escondeu"
+      ]
+     },
+     "texto": "Antes de pegar a estrada, você faz o grupo esperar na curva do pomar. Corre até a velha árvore, enfia a mão no oco e encontra a folha, intacta, cheirando a terra e a fumaça. Ninguém pergunta o que você foi buscar. Julius olha para o pomar por um segundo a mais."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Os primeiros dias passam como um sonho ruim. A estrada do oeste está cheia de gente fugindo: da guerra, da Febre, da fome. Famílias empurrando carroças. Velhos carregados nas costas dos filhos. Uma mulher que caminha segurando uma boneca de pano e conversa com ela como se fosse uma criança viva. Ninguém pergunta nada a ninguém. Todo mundo tem a mesma história, só muda o nome da cidade."
+    },
+    {
+     "tipo": "texto",
+     "texto": "No terceiro dia, vocês passam por uma aldeia onde não resta ninguém vivo. As portas estão marcadas com uma cruz cinza, o sinal de casa com Febre. Na praça, corpos que ninguém teve tempo de enterrar. Uma criança pequena, encostada no poço, como se tivesse só adormecido esperando alguém."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Elian para. Fica olhando para ela."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— A gente não pode deixar eles assim — ele diz."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Se pararmos meio dia aqui, perdemos a maré — diz Julius, com delicadeza. — E ninguém sabe se a Febre fica nos mortos. Seu pai ia querer vocês vivos."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Bram não diz nada. Tira o elmo e espera."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d10_enterro",
+     "variavel": "enterro",
+     "pergunta": "O que vocês fazem?",
+     "peso": "grande",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "todos",
+       "frase_livro": "Vocês param e enterram os mortos. Se fosse a sua aldeia, você ia querer que alguém parasse.",
+       "consequencia": [
+        "Leva o dia inteiro. Ninguém fala. Quando a última cova é fechada, Elian coloca uma pedra pequena sobre a da criança. Vocês perdem a maré e um dia de estrada."
+       ],
+       "efeitos": {
+        "flags": {
+         "perdeu_um_dia": true
+        },
+        "relacoes": {
+         "elian": 1
+        },
+        "casa": {
+         "capela": 1
+        }
+       },
+       "texto": "Param e enterram os mortos. Se fosse a sua aldeia, você ia querer que alguém parasse.",
+       "nota_roteiro": "Dignidade, e o risco da Febre e da maré perdida."
+      },
+      {
+       "id": "crianca",
+       "frase_livro": "Vocês enterram só a criança, depressa, e seguem.",
+       "consequencia": [
+        "Bram cava. Você coloca a criança na terra. Elian olha para os outros corpos, depois para você, e não pergunta por que só ela. Mas a pergunta fica no rosto dele por muito tempo."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": 0
+        }
+       },
+       "texto": "Enterram só a criança, depressa, e seguem.",
+       "nota_roteiro": "Um gesto pelo seu irmão. E a pergunta de por que só ela."
+      },
+      {
+       "id": "seguiram",
+       "frase_livro": "Vocês seguem em frente. Cada hora parada era uma hora a mais de risco para quem ainda respirava.",
+       "consequencia": [
+        "Você passa pela praça sem olhar para o poço. Elian olha. Fica olhando para trás até a aldeia sumir na curva."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": -1
+        },
+        "casa": {
+         "muralhas": 1
+        }
+       },
+       "texto": "Seguem em frente. Cada hora parada é uma hora a mais de risco para quem ainda respira.",
+       "nota_roteiro": "Prudente, e Elian vai lembrar."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se pararem para enterrar todos, perdem um dia, e esse dia muda quem eles encontram na estrada. Se seguirem, chegam mais cedo ao acampamento de Hilde, e ela ainda tem pão.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "A partir daquele dia, Elian para de falar."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Na encruzilhada do quinto dia, entre os refugiados que vêm do norte, você reconhece um aprendiz da forja. Ele está com o braço enfaixado e o olhar de quem dormiu pouco. Antes que você pergunte, ele responde."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Ela está viva. O ferreiro pôs a família numa carroça antes de a torre cair. Foram para o sul, para Meridia, como ele queria."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você sente as pernas fracas, e só então percebe que estava esperando o pior havia cinco dias, sem deixar o pensamento chegar até o fim."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "elin_despedida",
+      "em": [
+       "mentira"
+      ]
+     },
+     "texto": "Você pergunta se ela deixou algum recado. O aprendiz pensa um pouco. — Ela não falou de você — diz, sem maldade. E isso dói mais do que qualquer recado."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "elin_despedida",
+      "em": [
+       "meia_verdade"
+      ]
+     },
+     "texto": "O aprendiz tira do bolso um pedaço de ferro dobrado em forma de anel, malfeito, ainda com as marcas do martelo. — Ela mandou te dar, se eu te achasse. Disse que você ia entender. — Você não entende. Só vai entender muito depois: é a primeira coisa que ela forjou, aos nove anos, e você disse que era o anel mais feio do mundo."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "elin_despedida",
+      "em": [
+       "vai",
+       "silencio"
+      ]
+     },
+     "texto": "— Ela pediu pra dizer que foi — o aprendiz conta. — Que você ia saber o resto."
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se o jogador mentiu (\"Eu não sinto o mesmo\"): o aprendiz não tem recado nenhum. \"Ela não falou de você\", ele diz, sem maldade. E isso dói mais do que qualquer recado.*"
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se disse a verdade pela metade: o aprendiz tira do bolso um pedaço de ferro dobrado em forma de anel, malfeito, ainda com as marcas do martelo. \"Ela mandou te dar, se eu te achasse. Disse que você ia entender.\" Você não entende. Só vai entender muito depois: é a primeira coisa que ela forjou, aos nove anos, e você disse que era o anel mais feio do mundo.*"
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se mandou que ela fosse, ou se não disse nada: \"Ela pediu pra dizer que foi\", o aprendiz conta. \"Que você ia saber o resto.\"*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você fica parado na encruzilhada por muito tempo, depois que ele vai embora. Elian te puxa pela manga. Você segue. Mas, naquela noite, segura o broche da sua mãe na mão fechada até o metal ficar quente, e pensa que perdeu duas mulheres na mesma porta. Uma por medo de entrar. A outra por medo de deixá-la entrar."
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você percebe que, desde a noite do fogo, não chorou nenhuma vez. Não sabe se isso é força ou se alguma coisa dentro de você quebrou."
+    },
+    {
+     "tipo": "texto",
+     "texto": "As noites são piores que os dias. Durante o dia há o caminho, os pés doendo, a fome para ocupar a cabeça. À noite, em volta da fogueira, só há silêncio, e no silêncio a memória do pátio volta inteira. A neve. O sangue. A mão dele afrouxando no seu pulso."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Na quarta noite, Elian finalmente fala. Os outros dormem. Ele olha para o fogo."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Eu vou voltar. Vou descobrir quem foi. Vou achar os Morvane e matar cada um deles. Nem que eu morra."
+    },
+    {
+     "tipo": "texto",
+     "texto": "A voz dele treme. Ele tem catorze anos e a espada de treino ainda na cintura."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d11_elian_vinganca",
+     "variavel": "elian_vinganca",
+     "pergunta": "O que você diz ao seu irmão?",
+     "peso": "grande",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "promessa",
+       "frase_livro": "— Quando chegar a hora, a gente vai junto — você diz ao seu irmão. — Eu prometo.",
+       "consequencia": [
+        "Elian olha para você, e alguma coisa volta a acender nos olhos dele. Ele dorme naquela noite pela primeira vez desde o fogo. Segurando a espada de treino."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": 1
+        },
+        "flags": {
+         "prometeu_vinganca": true
+        }
+       },
+       "texto": "\"Quando chegar a hora, a gente vai junto. Eu prometo.\"",
+       "nota_roteiro": "Você dá a ele um motivo para continuar vivo. E alimenta o ódio dele."
+      },
+      {
+       "id": "verdade",
+       "frase_livro": "— Vingança não vai trazer o pai de volta — você diz.",
+       "consequencia": [
+        "— Eu sei — Elian responde, seco. — Não perguntei isso. — Ele se vira para o outro lado e finge dormir."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": -1
+        }
+       },
+       "texto": "\"Vingança não vai trazer o pai de volta.\"",
+       "nota_roteiro": "É verdade. E ele ouve que a dor dele não importa."
+      },
+      {
+       "id": "abraco",
+       "frase_livro": "Você não diz nada. Só senta mais perto e passa o braço pelos ombros dele.",
+       "consequencia": [
+        "Elian fica rígido. Depois, devagar, encosta a cabeça no seu ombro. Nenhum dos dois fala. O fogo estala até virar brasa."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": 1
+        }
+       },
+       "texto": "Você não diz nada. Só senta mais perto e passa o braço pelos ombros dele.",
+       "nota_roteiro": "Consolo sem palavras. E a pergunta fica sem resposta."
+      },
+      {
+       "id": "protecao",
+       "frase_livro": "— Até a ilha, você não sai do meu lado — você diz. — Não posso perder você também.",
+       "consequencia": [
+        "— Eu não sou criança — Elian diz. Mas, quando deita, deita perto de você."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": 0
+        }
+       },
+       "texto": "\"Até a ilha, você não sai do meu lado. Não posso perder você também.\"",
+       "nota_roteiro": "Você o protege. E decide por ele."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Elian é um companheiro-espelho. Isso começa a decidir se, no Ato 3, ele resiste ao Luminoso ou se entrega a ele. Nenhuma das quatro respostas o salva sozinha.*"
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "kellan_portao",
+      "em": [
+       "aceitou",
+       "paralisado"
+      ]
+     },
+     "texto": "É nessa noite que Kellan aparece na beira da fogueira, mancando, com um corte novo no rosto. Ninguém o ouviu chegar. Ele só diz: — Eles não eram Morvane. Lutavam como mercenários. — E se senta, longe de todos."
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se Kellan ficou no portão, é nessa noite que ele aparece na beira da fogueira, mancando, com um corte novo no rosto. Ele só diz: \"Eles não eram Morvane. Lutavam como mercenários.\" E se senta, longe de todos.*"
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "No sexto dia, a comida acaba."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Numa encruzilhada, refugiados montaram um acampamento improvisado. No centro, debaixo de uma lona remendada, uma mulher de meia-idade cuida dos doentes. Mangas arregaçadas, mãos vermelhas de tanto lavar panos, e uma voz calma que não combina com nada ao redor. Chamam-na de Hilde. Ela dá aos doentes o pouco que tem, sem perguntar de que casa eles são."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ela divide com vocês um saco de pão duro. É o último que tem. Você tenta recusar. Ela coloca o saco nas suas mãos do mesmo jeito que seu pai colocou a folha selada."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Pão guardado não alimenta ninguém."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Naquela tarde, ela aparece na beira da sua fogueira, sem fôlego."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Preciso de alguém forte. Tem uma menina na tenda dos doentes, no oitavo dia. Ela se debate, e eu não consigo segurá-la sozinha para dar o remédio. — Ela olha para você. — Só preciso que alguém segure a mão dela."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Oitavo dia. Uma tenda. Uma voz chamando lá de dentro."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Julius toca o seu braço. — Você é {o senhor|a senhora} agora. Se pegar a Febre, quem cuida do seu irmão?"
+    },
+    {
+     "tipo": "decisao",
+     "id": "d12_tenda",
+     "variavel": "tenda",
+     "pergunta": "O que você faz?",
+     "peso": "grande",
+     "tempo_segundos": null,
+     "mede_hesitacao": true,
+     "opcoes": [
+      {
+       "id": "entrou",
+       "frase_livro": "Você entra na tenda.",
+       "consequencia": [
+        "Lá dentro, o cheiro é de suor, vinagre e febre. A menina tem uns dez anos e a pele já cinzenta. Você segura as mãos dela enquanto Hilde dá o remédio. Ela aperta seus dedos com uma força que não combina com o tamanho dela."
+       ],
+       "efeitos": {
+        "flags": {
+         "entrou_pela_porta": true
+        },
+        "casa": {
+         "capela": 1
+        },
+        "relacoes": {
+         "hilde": 2
+        }
+       },
+       "texto": "Entra na tenda.",
+       "nota_roteiro": "Você enfrenta o medo. E arrisca deixar Elian sozinho no mundo."
+      },
+      {
+       "id": "fora",
+       "frase_livro": "Você ajuda de fora: busca água, panos e lenha, mas não entra.",
+       "consequencia": [
+        "Você carrega baldes até as mãos racharem. Hilde agradece cada um. E a cada balde, você para na entrada da tenda, e não passa dela."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "hilde": 1
+        }
+       },
+       "texto": "Ajuda de fora: busca água, panos, lenha, mas não entra.",
+       "nota_roteiro": "Útil e prudente. E a porta continua fechada."
+      },
+      {
+       "id": "recusou",
+       "frase_livro": "Você diz a Hilde que não pode. Tinha um irmão e um grupo para proteger.",
+       "consequencia": [
+        "Hilde não insiste. — Eu entendo — ela diz. E volta sozinha para a tenda. Você sabe o que essa frase lembra. Sabe muito bem."
+       ],
+       "efeitos": {
+        "casa": {
+         "muralhas": 1,
+         "rachaduras": 1
+        }
+       },
+       "texto": "Diz que não pode. Tem um irmão e um grupo para proteger.",
+       "nota_roteiro": "Responsável. E você sabe o que essa frase lembra."
+      },
+      {
+       "id": "bram",
+       "frase_livro": "Você manda Sir Bram no seu lugar. Ele era forte, e já era velho.",
+       "consequencia": [
+        "Bram olha para você por um segundo. Depois tira as luvas e entra na tenda sem dizer nada. Quando sai, horas depois, não reclama. Mas também não olha para você do mesmo jeito."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "bram": -1
+        }
+       },
+       "texto": "Manda Bram no seu lugar. Ele é forte e já é velho.",
+       "nota_roteiro": "Sensato. E você decide que a vida dele vale menos que a sua."
+      }
+     ]
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Seja qual for a escolha, naquela noite a lembrança vem inteira. Pela primeira vez, você deixa que ela termine."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Dez meses atrás. O oitavo dia da sua mãe. Seu pai estava na fronteira. A casa inteira dormia com panos no rosto, com medo. Era madrugada quando você ouviu a voz dela pelo corredor, fraca, dizendo o seu nome. Uma vez. Duas."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você levantou. Caminhou até a porta do quarto dela. Pôs a mão na maçaneta."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E parou."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você pensou na pele cinza. No nono dia. Nas crianças brincando de enterro. Pensou que, se entrasse, talvez fosse o próximo. E ficou ali, com a mão na madeira fria, ouvindo sua mãe chamar seu nome do outro lado. Uma terceira vez, mais fraca. Depois, silêncio."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você voltou para o quarto. Não dormiu."
+    },
+    {
+     "tipo": "texto",
+     "texto": "De manhã, quando finalmente entrou, ela já não reconhecia ninguém. Você segurou a mão dela até o fim, até ela esfriar, e quando seu pai chegou e perguntou se você tinha ficado com ela, você disse que sim. A noite toda."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Nunca contou a ninguém que, quando ela chamou, você não foi."
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se o jogador entrou na tenda de Hilde, a lembrança vem enquanto ele segura a mão da menina, e ela não morre naquela noite. Se não entrou, a lembrança vem enquanto ele ouve, do lado de fora, a menina chamar pela mãe. Nenhum dos dois caminhos cura a ferida. Um começa a limpá-la. O outro a abre de novo.*"
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "tenda",
+      "em": [
+       "entrou"
+      ]
+     },
+     "texto": "A lembrança vem enquanto você ainda segura as mãos da menina, na tenda. E ela não morre naquela noite. De madrugada, abre os olhos e pede água."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "tenda",
+      "em": [
+       "fora",
+       "recusou",
+       "bram"
+      ]
+     },
+     "texto": "A lembrança vem enquanto você está do lado de fora da tenda, ouvindo a menina chamar pela mãe. Uma vez. Duas. Você fica ali, {parado|parada} na entrada, exatamente como naquela noite."
+    },
+    {
+     "tipo": "marca",
+     "marca": "ferida",
+     "texto": "*A ferida é revelada por inteiro.*"
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Na madrugada seguinte, você acorda com um barulho. Uma sombra pequena está agachada ao lado das suas coisas, enfiando o saco de pão dentro da roupa. Antes que ela fuja, Sir Bram a agarra pelo braço e a levanta do chão como se não pesasse nada."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Na luz da fogueira, você vê quem é: uma garota magra, de uns dezessete anos, cabelo cortado a faca, olhos duros como pedra. Ela não grita. Não pede desculpas. Só olha para você, esperando."
+    },
+    {
+     "tipo": "texto",
+     "texto": "É o último pão. Elian não come direito há dois dias."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Ladra — diz Bram. — Se deixarmos passar, amanhã o acampamento inteiro rouba de nós. — Ele te encara. — {O senhor|A senhora} agora é você. Decida."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Todos acordaram. Julius diz baixinho que um senhor que não faz cumprir a lei logo não será respeitado por ninguém. Elian olha para a garota com uma mistura de raiva e pena. E então Hilde aparece na beira da luz, enxugando as mãos no avental."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Ah, você encontrou — ela diz para a garota, com toda a calma do mundo. — Eu disse que podia pegar o pão, menina. Esqueceu de levar o resto?"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Todo mundo sabe que é mentira. Ela sabe que todo mundo sabe. Mesmo assim, fica ali, esperando, com o olhar tranquilo pousado em você."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d13_ladra",
+     "variavel": "ladra",
+     "pergunta": "O que você faz?",
+     "peso": "grande",
+     "tempo_segundos": null,
+     "mede_hesitacao": true,
+     "opcoes": [
+      {
+       "id": "misericordia",
+       "frase_livro": "Você aceita o que Hilde disse e solta a garota com o pão.",
+       "consequencia": [
+        "A garota olha para você como se procurasse a armadilha. Não encontra. Guarda o pão dentro da roupa e some na escuridão. Elian não diz nada. Mas naquela noite vai dormir com fome, e o acampamento inteiro viu."
+       ],
+       "efeitos": {
+        "casa": {
+         "masmorra": 1,
+         "capela": 1
+        },
+        "relacoes": {
+         "nell": 2,
+         "elian": -1
+        }
+       },
+       "texto": "Aceita o que disse Hilde e solta a garota com o pão.",
+       "nota_roteiro": "Misericórdia. E seu irmão passa mais um dia com fome, e o acampamento inteiro viu."
+      },
+      {
+       "id": "pao_de_volta",
+       "frase_livro": "Você solta a garota, mas toma o pão de volta.",
+       "consequencia": [
+        "Bram a solta. Ela devolve o pão sem resistir e vai embora de mãos vazias, sem olhar para trás."
+       ],
+       "efeitos": {
+        "casa": {
+         "cofre": 1
+        },
+        "relacoes": {
+         "nell": -1
+        }
+       },
+       "texto": "Solta a garota, mas toma o pão de volta.",
+       "nota_roteiro": "Justo com os seus. E ela volta para a estrada sem nada."
+      },
+      {
+       "id": "trabalho",
+       "frase_livro": "Você decide que ela vai trabalhar para o grupo até a costa, carregando água e lenha, para pagar o que comeu.",
+       "consequencia": [
+        "A garota aceita sem discutir, com os olhos ainda duros. Nos dias seguintes, carrega mais água do que qualquer um. Nunca reclama. Nunca agradece."
+       ],
+       "efeitos": {
+        "casa": {
+         "masmorra": 1
+        },
+        "relacoes": {
+         "nell": 1
+        },
+        "flags": {
+         "nell_no_grupo": true
+        }
+       },
+       "texto": "Ela trabalha para o grupo até a costa, carregando água e lenha, para pagar o que comeu.",
+       "nota_roteiro": "Justiça com misericórdia. Mas é cativeiro, e ela vai odiar você por isso. Ou não."
+      },
+      {
+       "id": "porcao",
+       "frase_livro": "Você dá a ela a sua própria porção e devolve o pão ao grupo.",
+       "consequencia": [
+        "Ela fica olhando para o pedaço de pão na mão como se fosse um enigma. Você passa aquele dia fraco, com a cabeça leve. Elian passa o dia olhando para você. Na manhã seguinte, a garota ainda está no acampamento, a alguns passos do grupo, como quem não sabe se tem o direito de seguir."
+       ],
+       "efeitos": {
+        "casa": {
+         "cofre": -1,
+         "capela": 1
+        },
+        "relacoes": {
+         "nell": 2,
+         "elian": -1
+        },
+        "flags": {
+         "nell_no_grupo": true
+        }
+       },
+       "texto": "Dá a ela a sua própria porção e devolve o pão ao grupo.",
+       "nota_roteiro": "Generoso. Você enfraquece, e Elian vê você colocar uma estranha à frente dele."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Seja qual for a escolha, antes de sair da luz da fogueira a garota diz uma palavra: \"Nell.\" É o nome dela. O que ela se torna depende do que acabou de acontecer: testemunha e aliada no mistério do mosteiro, ou espiã do Luminoso.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Depois que tudo acaba, Hilde passa por você a caminho dos doentes e diz, sem parar de andar:"
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Todo mundo merece a lei. Mas ninguém vive só dela."
+    },
+    {
+     "tipo": "marca",
+     "marca": "casa",
+     "texto": "*A masmorra, o salão e o cofre reagem. Hilde segue com o grupo até a costa, porque diz que na ilha há mais doentes do que mãos.*"
+    }
+   ]
+  },
+  {
+   "id": "cap4",
+   "titulo": "Capítulo 4 — O que se diz a um pai",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Vocês chegam à costa no nono dia, com o mar cinzento batendo contra as pedras e a ilha de Santa Vigília escondida atrás da névoa. O barqueiro só atravessa na maré da manhã. Vocês têm uma noite."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Foi Sir Bram quem lembrou."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Ele não teve enterro — o velho cavaleiro diz, olhando para o mar. — Não está certo. Um homem como ele não pode ir embora sem que ninguém diga nada."
+    },
+    {
+     "tipo": "texto",
+     "texto": "No alto de um penhasco de onde se vê o norte, vocês fazem como os antigos faziam. Não há corpo para enterrar. Então cada um carrega uma pedra e coloca sobre as outras, até formar um monte da altura de um homem. Pedra sobre pedra, para o homem que se chamava Pedra. Bram crava no topo a espada do seu pai. Você não sabia que ele a tinha trazido. Ele a pegou do pátio naquela noite, no meio do fogo, e carregou durante nove dias sem dizer nada."
+    },
+    {
+     "tipo": "texto",
+     "texto": "O sol começa a se pôr. O vento traz cheiro de sal e de chuva."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Um por um, eles falam."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Bram fala primeiro. Conta que seu pai, aos dezesseis anos, desobedeceu a uma ordem para salvar um grupo de prisioneiros e levou vinte chibatadas por isso. E então, sem querer, solta um risinho e conta o resto: que na mesma semana Pierre tentou cortejar a filha do ferreiro, caiu do telhado do estábulo tentando impressioná-la e passou um mês mancando com as costas em carne viva e a perna enfaixada. \"E a moça se casou com o ferreiro do vilarejo vizinho\", diz Bram. Elian ri. Depois você. Depois até Hilde. É um riso molhado, que vira choro no meio, e ninguém sabe direito se está rindo ou chorando. Bram termina baixinho: \"Ele era melhor do que eu. Em tudo.\""
+    },
+    {
+     "tipo": "texto",
+     "texto": "Só você não ri até o fim. A filha do ferreiro. A moça que se casou com outro. Você pensa em Elin, numa carroça a caminho do sul, e numa coisa que ninguém nunca te contou: a avó dela era aquela moça. Seu pai também não conseguiu ficar com ela. A diferença é que ele caiu do telhado tentando. Você nem subiu."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Mestre Julius fala com elegância, como sempre. Da generosidade de Pierre, da sua justiça, dos anos de serviço. São palavras bonitas. As mesmas que se diriam sobre qualquer senhor."
+    },
+    {
+     "tipo": "marca",
+     "marca": "pista",
+     "texto": "*Julius fala de Pierre como quem lê um documento. Nenhuma lembrança pessoal, em vinte anos.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Sabine tenta falar e não consegue. Abre a boca duas vezes. Na terceira, se vira e se afasta pelo penhasco, com o xale apertado contra o peito. Você a ouve chorar ao longe. Não parece choro de saudade. Parece de culpa."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d14_sabine_penhasco",
+     "variavel": "sabine_penhasco",
+     "pergunta": "O que você faz?",
+     "peso": "pequena",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "foi",
+       "frase_livro": "Você deixa o monte de pedras e vai atrás de Sabine.",
+       "consequencia": [
+        "Você a encontra na beira do penhasco. Ela segura suas duas mãos, com força. — Se um dia você descobrir algo terrível sobre mim — diz —, lembre que eu amava o seu pai. — E não diz mais nada."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "sabine": 1
+        },
+        "casa": {
+         "biblioteca": 1
+        }
+       },
+       "texto": "Vai atrás dela.",
+       "nota_roteiro": "Ela está sofrendo. E você deixa a cerimônia do seu pai pela metade."
+      },
+      {
+       "id": "hilde",
+       "frase_livro": "Você pede a Hilde que vá atrás de Sabine.",
+       "consequencia": [
+        "Hilde vai. Quando as duas voltam, Sabine está mais calma, e Hilde não conta o que ouviu. Nunca vai contar."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "sabine": 0
+        }
+       },
+       "texto": "Pede a Hilde que vá.",
+       "nota_roteiro": "Você cuida dela sem sair do seu lugar. E perde o que ela diria a você."
+      },
+      {
+       "id": "sozinha",
+       "frase_livro": "Você deixa Sabine sozinha. Cada um carregava o luto do seu jeito.",
+       "consequencia": [
+        "O choro dela se mistura com o vento até você não saber mais qual é qual."
+       ],
+       "efeitos": {},
+       "texto": "Deixa-a sozinha. Cada um carrega o luto do seu jeito."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se o jogador vai atrás, Sabine segura as mãos dele e diz: \"Se um dia você descobrir algo terrível sobre mim, lembre que eu amava o seu pai.\" E não diz mais nada.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Elian não fala. Coloca no monte a espada de treino, aquela que ele nunca tirava da cintura. Fica um tempo com a mão sobre ela. Depois volta para o seu lado e segura a sua mão, como fazia quando era pequeno e tinha medo do escuro. Ele não faz isso há anos."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E então todos olham para você."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você pensa em tudo o que não disse. Nas vezes em que achou que ainda haveria tempo. Na conversa nas muralhas, quando ele perguntou se sua mãe tinha ficado sozinha, e no que você respondeu. No beijo na testa. Nas escadas onde você não chamou por ele."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E pensa na porta."
+    },
+    {
+     "tipo": "texto",
+     "texto": "O vento para por um instante, como se também estivesse esperando."
+    },
+    {
+     "tipo": "resposta_livre",
+     "id": "monte_de_pedras",
+     "variavel": "monte_texto",
+     "pergunta": "O que você diz ao seu pai?",
+     "minimo_caracteres": 0,
+     "vai_para_chave": 1
+    },
+    {
+     "tipo": "nota",
+     "texto": "*O jogador escreve com as próprias palavras. Nada é julgado na hora. O texto é guardado e lido pela Chave 1. Se o jogador confessar a porta aqui, diante de todos ou só para o pai, isso pesa muito. Se escrever muito pouco ou nada, isso também é uma resposta.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Quando você termina, Kellan se aproxima por trás. Fica parado diante do monte de pedras, com o braço ferido pendurado, e fala baixo, quase só para si:"
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Você nunca me chamou de filho. Nem uma vez. — Uma pausa longa. — Mas eu era."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E coloca a última pedra."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "kellan_portao",
+      "em": [
+       "aceitou"
+      ]
+     },
+     "texto": "— Obrigado por me deixar ser filho dele por uma noite — Kellan diz, sem olhar para você."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "kellan_portao",
+      "em": [
+       "ficou_junto"
+      ]
+     },
+     "texto": "Kellan não diz nada. Só coloca a mão no seu ombro, por um momento, antes de se afastar."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "promessa_kellan_pendente",
+      "em": [
+       true
+      ]
+     },
+     "texto": "Ele não diz mais nada. Mas, quando passa por você, não te olha. A conversa com o pai, aquela que você prometeu para quando ele estivesse mais calmo, nunca aconteceu."
+    },
+    {
+     "tipo": "nota",
+     "texto": "*O que Kellan acrescenta depende do que o jogador fez por ele no banquete e no portão. Se o jogador lhe deu a honra de ficar, ele diz: \"Obrigado por me deixar ser filho dele por uma noite.\" Se o jogador ficou ao lado dele, ele só coloca a mão no seu ombro. Se o jogador prometeu falar com o pai e não falou, ele não diz nada. Mas olha diferente a partir de agora.*"
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Mais tarde, quando a fogueira é só brasa, Bram vai até o monte e arranca a espada do seu pai. Ele a estende para você pela lâmina, com o cabo virado na sua direção."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Ela não é para ficar aqui enferrujando. Uma casa precisa de quem a carregue. A decisão é sua. Sempre vai ser, daqui pra frente."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você segura a espada. É mais pesada do que lembrava. Do outro lado da fogueira, Elian olha para ela. E, mais afastado, de costas para todos, Kellan finge que não está olhando. Os dois têm o sangue do seu pai. Os dois perderam o mesmo homem."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d15_espada",
+     "variavel": "espada",
+     "pergunta": "O que você faz com a espada do seu pai?",
+     "peso": "grande",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "ficou",
+       "frase_livro": "Você fica com a espada do seu pai. A casa precisava de {um senhor|uma senhora}.",
+       "consequencia": [
+        "Você prende a espada na cintura. Pesa no quadril de um jeito que vai demorar a ficar natural. Elian olha para ela por um tempo, e depois para o fogo. Kellan não olha."
+       ],
+       "efeitos": {
+        "casa": {
+         "muralhas": 1
+        }
+       },
+       "texto": "Fica com ela. A casa precisa de um senhor, e ver você com ela vai dar coragem aos outros.",
+       "nota_roteiro": "Você assume o peso. E os dois irmãos ficam sem nada do pai."
+      },
+      {
+       "id": "elian",
+       "frase_livro": "Você entrega a espada do seu pai a Elian.",
+       "consequencia": [
+        "Elian segura a espada com as duas mãos. É grande demais para ele. Ele não diz obrigado. Abraça a espada como se abraçasse o pai, e dorme com ela."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "elian": 2,
+         "kellan": -1
+        },
+        "flags": {
+         "elian_armado": true
+        }
+       },
+       "texto": "Entrega a Elian. Ele perdeu a espada de treino no monte e precisa de algo para continuar.",
+       "nota_roteiro": "Um gesto de amor. E você arma um menino de catorze anos que quer vingança."
+      },
+      {
+       "id": "kellan",
+       "frase_livro": "Você entrega a espada do seu pai a Kellan.",
+       "consequencia": [
+        "Kellan não estende a mão de imediato. Fica olhando para o cabo, como se fosse queimar. Quando finalmente a segura, a voz dele sai rouca: — Você sabe o que está fazendo? — Você sabe. Ou acha que sabe. Do outro lado da fogueira, Elian se levanta e vai dormir longe de vocês."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "kellan": 3,
+         "elian": -2
+        },
+        "flags": {
+         "kellan_com_espada": true
+        }
+       },
+       "texto": "Entrega a Kellan. É o reconhecimento que o pai nunca deu.",
+       "nota_roteiro": "Justiça. E você entrega o símbolo da casa a quem tem uma carta que pode tomar a herança."
+      },
+      {
+       "id": "monte",
+       "frase_livro": "Você devolve a espada ao monte de pedras. Ela pertencia a ele.",
+       "consequencia": [
+        "Você crava a espada de novo no alto do monte. O vento assobia na lâmina. Bram tira o elmo, em silêncio. Ninguém leva nada do pai consigo."
+       ],
+       "efeitos": {
+        "casa": {
+         "capela": 1
+        }
+       },
+       "texto": "Devolve ao monte de pedras. Ela pertence a ele.",
+       "nota_roteiro": "Respeito ao morto. E você deixa a casa sem símbolo."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Essa decisão pesa nos arcos de Kellan e de Elian e entra na Capela e no Salão da casa.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Naquela noite, {sozinho|sozinha}, olhando para o mar, você finalmente chora. Pela primeira vez desde a noite do fogo. Pela primeira vez desde a sua mãe. Chora sem barulho, do jeito que aprendeu no estábulo."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E dessa vez, sem que você perceba, Hilde está sentada a alguns passos de distância. Não diz nada. Não tenta consolar. Só fica ali, até o fim, para que você não chore {sozinho|sozinha}."
+    }
+   ]
+  },
+  {
+   "id": "cap5",
+   "titulo": "Capítulo 5 — O fogo na praia",
+   "blocos": [
+    {
+     "tipo": "nota",
+     "texto": "*Referências desta cena: o caminho de Emaús (Lucas 24) e o encontro na praia ao amanhecer (João 21), quando Jesus prepara peixe e pão no fogo para os discípulos cansados. Nada disso é dito no jogo. Quem conhece, reconhece.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você acorda antes de todos, com o céu ainda azul-escuro e o mar parado como vidro."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E sente o cheiro antes de ver. Peixe assando. Pão quente."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Lá embaixo, na areia, perto do barco, alguém acendeu uma fogueira. Um homem está agachado ao lado dela, virando peixes sobre as brasas com a ponta de um graveto. Sozinho. Sem cavalo, sem armas, sem bagagem. Só um manto gasto da cor da terra e as sandálias de quem andou muito."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você desce o penhasco devagar, com a mão no cabo da espada. Depois de tudo, ninguém é inofensivo."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ele levanta os olhos quando você chega. E sorri, como quem estava esperando."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Chegue mais perto. Está frio."
+    },
+    {
+     "tipo": "marca",
+     "marca": "efeito",
+     "texto": "*O jogo muda. A música desaparece, fica só o som das ondas e do fogo. A luz da tela esquenta, dourada. O texto aparece mais devagar, palavra por palavra. Nada pisca, nada treme. O jogador sente antes de entender.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você não sabe por quê, mas solta o cabo da espada."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Um por um, os outros descem, atraídos pelo cheiro. Elian primeiro, com fome. Depois Bram, desconfiado. Sabine, Kellan, Hilde. Mestre Julius vem por último, com o baú de couro debaixo do braço."
+    },
+    {
+     "tipo": "texto",
+     "texto": "O homem não pergunta quem vocês são. Só parte o pão e divide. Você conta os peixes: quatro, pequenos. Vocês são sete. Ninguém sabe dizer depois em que momento aconteceu, mas todos comem até ficarem satisfeitos, e ainda sobra."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Durante a refeição, ele fala pouco. Mas fala com cada um."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Para Elian, entrega o maior pedaço de pão: \"Você não precisa ser forte hoje.\" Elian, que não chorou em nove dias, abaixa a cabeça e chora."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Para Sir Bram, que o encara de braços cruzados: \"Você ainda pode voltar ao Vau Vermelho.\" O velho cavaleiro fica branco. Ninguém nunca soube o que aconteceu no Vau Vermelho. Ninguém."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Para Sabine, estende um peixe e segura a mão dela por um momento: \"O que foi feito no escuro pode ser trazido para a luz. E perdoado.\" Sabine puxa a mão como se tivesse se queimado."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Para Kellan, diz só uma palavra. O nome dele. Mas diz com tanto cuidado que Kellan fica imóvel, como se fosse a primeira vez que alguém o chamasse."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Para Hilde, não diz nada. Só sorri, e ela sorri de volta, como velhos conhecidos."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "nell_no_grupo",
+      "em": [
+       true
+      ]
+     },
+     "texto": "Nell está a alguns passos, sem coragem de se aproximar. Ele se levanta, vai até ela e a serve antes de voltar para o fogo. — Ninguém te deve nada — diz. — E mesmo assim, isto é seu. — Ela não sabe o que fazer com as mãos."
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se Nell está com o grupo, ele a serve antes de todos e diz: \"Ninguém te deve nada. E mesmo assim, isto é seu.\" Ela não sabe o que fazer com as mãos.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Para Mestre Julius, também não diz nada. Apenas olha. Um olhar longo, calmo, sem raiva."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Julius sustenta o olhar por um segundo. Depois se levanta, murmura algo sobre ver se o barqueiro já acordou, e vai embora sem terminar de comer."
+    },
+    {
+     "tipo": "marca",
+     "marca": "pista",
+     "texto": "*Julius é o único que não consegue ficar perto do Andarilho.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "E então o homem olha para você."
+    },
+    {
+     "tipo": "texto",
+     "texto": "É um olhar que você não sabe descrever. Não é de quem julga, nem de quem tem pena. É o olhar de quem te conhece. Inteiro. O estábulo, a cadeira vazia, as escadas onde você não chamou seu pai. A porta. Principalmente a porta. E mesmo assim continua olhando com carinho."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você sente vontade de chorar e de rir ao mesmo tempo. Sente uma coisa que não sentia desde criança, quando dormia com a porta aberta ouvindo a voz dos seus pais na sala. Segurança. Como se, pela primeira vez em muito tempo, não houvesse nada a temer."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Você carrega dois pesos — ele diz, baixinho, só para você. — Um que é seu, e um que não é. Um dia vai precisar saber qual é qual. Não tenha pressa. Mas não fuja."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d16_andarilho",
+     "variavel": "andarilho_pergunta",
+     "pergunta": "O que você faz?",
+     "peso": "grande",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "quem",
+       "frase_livro": "Você pergunta quem ele é.",
+       "consequencia": [
+        "Ele sorri. — Você vai saber, quando me encontrar de novo."
+       ],
+       "efeitos": {
+        "casa": {
+         "capela": 1
+        }
+       },
+       "texto": "Pergunta quem ele é."
+      },
+      {
+       "id": "venha",
+       "frase_livro": "Você pede que ele venha com vocês para a ilha.",
+       "consequencia": [
+        "— Eu vou estar lá antes de vocês — ele diz."
+       ],
+       "efeitos": {
+        "casa": {
+         "capela": 1
+        }
+       },
+       "texto": "Pede que ele venha com vocês para a ilha."
+      },
+      {
+       "id": "troca",
+       "frase_livro": "Você oferece algo em troca da comida.",
+       "consequencia": [
+        "Ele balança a cabeça, devagar, sem deixar de sorrir. — Já está pago."
+       ],
+       "efeitos": {
+        "casa": {
+         "cofre": 1
+        }
+       },
+       "texto": "Oferece algo em troca da comida: uma moeda, a espada, qualquer coisa."
+      },
+      {
+       "id": "peso",
+       "frase_livro": "Você pergunta qual dos dois pesos é o seu.",
+       "consequencia": [
+        "Ele olha para você com uma ternura que dói. — Você já sabe. Esse é o problema."
+       ],
+       "efeitos": {
+        "casa": {
+         "biblioteca": 1,
+         "capela": 1
+        }
+       },
+       "texto": "Pergunta qual dos dois pesos é o seu."
+      },
+      {
+       "id": "agradece",
+       "frase_livro": "Você não diz nada. Só agradece com a cabeça.",
+       "consequencia": [
+        "Ele sorri. E aquele sorriso vale mais do que qualquer resposta."
+       ],
+       "efeitos": {
+        "casa": {
+         "capela": 1
+        }
+       },
+       "texto": "Não diz nada. Só agradece com a cabeça."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Aqui não existe opção melhor. O jogo só observa o que o jogador procura diante de alguém assim: identidade, proteção, troca, resposta, ou nada. Ele responde com uma frase curta, e nunca exatamente o que foi perguntado. Quem ele é: \"Você vai saber, quando me encontrar de novo.\" Vir junto: \"Eu vou estar lá antes de vocês.\" Pagamento: \"Já está pago.\" Qual peso: \"Você já sabe. Esse é o problema.\" Se o jogador só agradece, ele sorri, e esse sorriso vale mais que qualquer resposta.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ele se levanta, sacode a areia do manto e caminha pela praia, para o sul, sem pressa."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você fica olhando. A névoa da manhã sobe do mar. Por um momento você ainda vê a silhueta dele. Depois, não vê mais."
+    },
+    {
+     "tipo": "texto",
+     "texto": "A música volta. A luz volta ao normal. O vento frio volta a soprar."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E você sente falta. Uma falta estranha, de algo que não sabia que tinha até perder."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Quando vocês vão pagar a travessia, o barqueiro balança a cabeça."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Já está pago. O homem da fogueira pagou ontem à noite. Pagou por todos vocês."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ontem à noite, quando ele pagou, ninguém tinha descido até a praia. E o barqueiro sabe dizer, sem errar, quantos vocês são."
+    },
+    {
+     "tipo": "marca",
+     "marca": "casa",
+     "texto": "*Na Capela da casa, até aqui em ruínas, uma única vela se acende. O jogador ainda não sabe o que ela significa.*"
+    }
+   ]
+  },
+  {
+   "id": "cap6",
+   "titulo": "Capítulo 6 — A ilha que não dorme",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "A travessia leva a manhã inteira. O barco corta a névoa devagar, e por muito tempo não há nada além de água cinza e céu cinza, como se o mundo tivesse acabado e só restasse aquele barco."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E então a ilha aparece."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Santa Vigília não é bonita. É enorme. Um rochedo negro que sobe direto do mar, e no alto dele o mosteiro, construído com a mesma pedra escura, como se tivesse crescido da rocha. Torres estreitas. Janelas pequenas. No centro, uma construção redonda, sem janela nenhuma: a Biblioteca Funda. Dizem que ela desce mais para dentro da rocha do que sobe para o céu."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Os sinos tocam quando vocês desembarcam. Eles tocam a cada hora, de dia e de noite, há trezentos anos. Os Vigilantes acreditam que, se o mosteiro algum dia dormir, alguma coisa vai acordar."
+    },
+    {
+     "tipo": "texto",
+     "texto": "No alto da escadaria, um monge espera."
+    },
+    {
+     "tipo": "texto",
+     "texto": "É alto, magro, de cabeça raspada e barba grisalha. Os olhos são completamente brancos, como leite. Mesmo assim, ele desce os degraus sem bengala e para exatamente na sua frente. Não na de Bram, que é o mais velho, nem na de Julius, que é o mais bem vestido. Na sua."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Pierre está morto — ele diz. Não é uma pergunta."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ele ergue a mão e toca seu rosto com a ponta dos dedos, como quem lê uma página."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Você chegou com cinza na roupa e uma pergunta no peito. A cinza sai com água. A pergunta, não. — Ele abaixa a mão. — Meu nome é Nikola. Seu pai era meu amigo. Entre."
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se o jogador trouxe a folha, entrega aqui. Nikola passa os dedos sobre a cera e sabe, só pelo toque, se ela foi rompida.*"
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "var": "folha_com_jogador",
+      "em": [
+       true
+      ]
+     },
+     "texto": "Você entrega a folha. Nikola passa os dedos sobre a cera devagar, como quem lê."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "todos": [
+       {
+        "var": "folha_com_jogador",
+        "em": [
+         false
+        ]
+       },
+       {
+        "nao": {
+         "var": "folha",
+         "em": [
+          "julius"
+         ]
+        }
+       }
+      ]
+     },
+     "texto": "Você conta a Nikola que a folha ficou no castelo, e que o castelo queimou. — O papel queima — ele diz. — O que estava escrito, não."
+    },
+    {
+     "tipo": "texto",
+     "se": {
+      "todos": [
+       {
+        "var": "folha_com_jogador",
+        "em": [
+         false
+        ]
+       },
+       {
+        "var": "folha",
+        "em": [
+         "julius"
+        ]
+       }
+      ]
+     },
+     "texto": "Você conta a Nikola sobre a folha, que a guardou no escritório por conselho de Mestre Julius, e que o escritório queimou. Nikola fica em silêncio por um tempo longo demais. Depois pergunta só: — Quem mais sabia dela?"
+    },
+    {
+     "tipo": "decisao",
+     "id": "d17_nikola_leu",
+     "variavel": "nikola_leu",
+     "pergunta": "Nikola pergunta: \"Você leu?\"",
+     "peso": "pequena",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "li",
+       "frase_livro": "— Li — você diz a Nikola.",
+       "consequencia": [
+        "Nikola acena devagar. — Obrigado por não mentir para um cego — ele diz. — É mais fácil do que parece."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "nikola": 1
+        }
+       },
+       "texto": "\"Li.\"",
+       "nota_roteiro": "A verdade, e ele vai saber que você desobedece quando acha que deve."
+      },
+      {
+       "id": "nao",
+       "frase_livro": "— Não — você diz a Nikola.",
+       "consequencia": [
+        "Os dedos de Nikola passam mais uma vez pela cera partida. Ele não diz nada. Mas sabe."
+       ],
+       "efeitos": {
+        "casa": {
+         "rachaduras": 1
+        },
+        "relacoes": {
+         "nikola": -1
+        }
+       },
+       "texto": "\"Não.\"",
+       "nota_roteiro": "Ele sabe que a cera foi rompida. Não diz nada. Mas sabe."
+      },
+      {
+       "id": "justificou",
+       "frase_livro": "— Precisava saber o que estava carregando — você diz a Nikola.",
+       "consequencia": [
+        "Nikola fica em silêncio um instante. — É uma boa razão — ele diz. — Quase todas as razões são boas. — E guarda a folha."
+       ],
+       "efeitos": {
+        "casa": {
+         "biblioteca": 1
+        }
+       },
+       "texto": "\"Precisava saber o que estava carregando.\"",
+       "nota_roteiro": "Uma justificativa. Ele ouve com atenção o que você escolheu defender."
+      }
+     ],
+     "se": {
+      "todos": [
+       {
+        "var": "folha",
+        "em": [
+         "leu"
+        ]
+       },
+       {
+        "var": "folha_com_jogador",
+        "em": [
+         true
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Se a folha se perdeu no fogo, Nikola diz: \"O papel queima. O que estava escrito, não.\" Se o jogador a levou a Julius, Nikola fica em silêncio por um tempo longo demais, e pergunta só: \"Quem mais sabia dela?\"*"
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "No pátio interno, vocês cruzam com o Abade Ancel. Um homem baixo, largo, de rosto duro e mãos muito limpas. Ele olha para o grupo como quem olha para um problema de contabilidade."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— A ilha tem comida para os irmãos, não para a guerra inteira — ele diz a Nikola, sem olhar para vocês. — Três dias. Depois, que Deus os guie para outro lugar."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d18_abade",
+     "variavel": "abade",
+     "pergunta": "O que você faz?",
+     "peso": "pequena",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "silencio",
+       "frase_livro": "Você aceita em silêncio. A casa era dele.",
+       "consequencia": [
+        "O Abade acena, satisfeito, e segue pelo pátio. Três dias."
+       ],
+       "efeitos": {
+        "flags": {
+         "abade_prazo": true
+        }
+       },
+       "texto": "Aceita em silêncio. A casa é dele.",
+       "nota_roteiro": "Humildade. E em três dias vocês não têm para onde ir."
+      },
+      {
+       "id": "trabalho",
+       "frase_livro": "— Nos deixe ficar — você diz ao Abade —, e trabalharemos pelo que comermos.",
+       "consequencia": [
+        "O Abade mede você de cima a baixo. — Trabalho não falta — diz, frio. — Vamos ver se a vontade dura. — E vocês ficam."
+       ],
+       "efeitos": {
+        "flags": {
+         "abade_trabalho": true
+        }
+       },
+       "texto": "Oferece trabalho: \"Nos deixe ficar, e trabalharemos pelo que comermos.\"",
+       "nota_roteiro": "Digno e prático. E você coloca seu grupo a serviço de um homem que não conhece."
+      },
+      {
+       "id": "lembrou",
+       "frase_livro": "— Meu pai protegeu esta ordem por vinte anos — você lembra ao Abade.",
+       "consequencia": [
+        "Os olhos do Abade endurecem. — E esta ordem rezou por ele por vinte anos — responde. — Considero a dívida paga. — Mesmo assim, não manda vocês embora. Mas você acabou de fazer um inimigo."
+       ],
+       "efeitos": {
+        "flags": {
+         "abade_inimigo": true
+        },
+        "casa": {
+         "muralhas": 1
+        }
+       },
+       "texto": "Lembra a ele quem você é: \"Meu pai protegeu esta ordem por vinte anos.\"",
+       "nota_roteiro": "Você defende os seus. E faz um inimigo poderoso no primeiro dia."
+      }
+     ]
+    },
+    {
+     "tipo": "texto",
+     "texto": "O Abade responde o mínimo. Mas você percebe que, por um instante, os olhos dele vão até a folha nas mãos de Nikola, e ficam ali um segundo a mais do que deveriam."
+    },
+    {
+     "tipo": "marca",
+     "marca": "pista",
+     "texto": "*O Abade reconhece a folha.*"
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Nikola leva você pela galeria que contorna a Biblioteca Funda. No caminho, uma porta lateral se abre e alguém sai carregando uma pilha de livros tão alta que não enxerga para onde vai. Vocês trombam. Os livros se espalham pelo chão de pedra."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Quem os carregava é uma mulher da sua idade, de tinta nos dedos e olhos rápidos, que não usa hábito de monja. Ela olha para os livros no chão, depois para você, depois para a espada na sua cintura."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Claro — ela diz. — {Um nobre|Uma nobre}. Atravessam o reino inteiro sem olhar onde pisam e esperam que o mundo junte o que eles derrubam."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Maren — diz Nikola, com paciência de quem já viu isso muitas vezes. — Essa pessoa enterrou o pai há dez dias."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ela hesita. Só um pouco."
+    },
+    {
+     "tipo": "decisao",
+     "id": "d19_maren",
+     "variavel": "maren_encontro",
+     "pergunta": "O que você faz?",
+     "peso": "pequena",
+     "tempo_segundos": null,
+     "mede_hesitacao": false,
+     "opcoes": [
+      {
+       "id": "juntou",
+       "frase_livro": "Você se abaixa e começa a juntar os livros, sem dizer nada.",
+       "consequencia": [
+        "Ela fica olhando você juntar os livros dela, sem ajudar. Quando você estende o último, ela o pega com cuidado, como se esperasse que você fosse puxar de volta."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "maren": 1
+        }
+       },
+       "texto": "Abaixa e começa a juntar os livros, sem dizer nada."
+      },
+      {
+       "id": "retrucou",
+       "frase_livro": "— E você anda com uma torre de livros na frente do rosto e culpa quem está no caminho — você responde.",
+       "consequencia": [
+        "Ela abre a boca para responder, e fecha. Por um segundo, quase sorri. Quase."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "maren": 1
+        }
+       },
+       "texto": "Responde à altura: \"E você anda com uma torre de livros na frente do rosto e culpa quem está no caminho.\""
+      },
+      {
+       "id": "desculpa",
+       "frase_livro": "Você pede desculpas, mesmo sem ter culpa.",
+       "consequencia": [
+        "— Não precisa — ela diz, mais baixo. Parece não saber o que fazer com {um nobre|uma nobre} que pede desculpas."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "maren": 0
+        }
+       },
+       "texto": "Pede desculpas, mesmo sem ter culpa."
+      },
+      {
+       "id": "riu",
+       "frase_livro": "Você ri. Era a primeira coisa absurda em dez dias, e você não consegue evitar.",
+       "consequencia": [
+        "Ela fica vermelha, de raiva ou de outra coisa. — Que bom que eu divirto alguém — diz. Mas, quando se vira, você tem quase certeza de que ela também está segurando o riso."
+       ],
+       "efeitos": {
+        "relacoes": {
+         "maren": 1
+        }
+       },
+       "texto": "Ri. É a primeira coisa absurda em dez dias, e você não consegue evitar."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Cada resposta mostra algo diferente a Maren, e é o começo do romance mais lento do jogo, se o coração do jogador se inclinar para ela. Ela respeita quem não se curva, mas só se aproxima de quem não se acha superior. Nenhuma resposta é certa: o orgulho pode impressioná-la, e a humildade pode parecer fraqueza.*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Seja qual for a resposta, ela recolhe o último livro, o aperta contra o peito e vai embora. Antes de virar o corredor, olha para trás por um segundo. Depois some."
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "A ceia é servida no refeitório, uma sala comprida de pedra fria onde os monges comem em silêncio, ouvindo um irmão ler em voz alta. Pela primeira vez em dez dias, há comida quente, um teto e paredes que não vão pegar fogo."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você deveria se sentir {seguro|segura}. Não se sente."
+    },
+    {
+     "tipo": "texto",
+     "texto": "No meio da refeição, Nikola se inclina na sua direção, como quem puxa uma conversa qualquer."
+    },
+    {
+     "tipo": "chave",
+     "chave": 1,
+     "variavel": "chave1_resposta",
+     "falante": "Nikola",
+     "mostra": "pergunta_e_resposta"
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Neste momento, a IA recebe tudo o que o jogador fez até aqui:*"
+    },
+    {
+     "tipo": "nota",
+     "texto": "- *cada decisão, o tempo que levou em cada uma e se mudou de ideia antes de confirmar;*\n- *o que respondeu ao pai sobre a noite da mãe, e se entrou na tenda de Hilde;*\n- *o que escreveu no monte de pedras;*\n- *como tratou Kellan, Elian, Nell, Sabine, Hilde, Maren e o Andarilho;*\n- *em quem confiou: Julius, o próprio julgamento, ninguém.*"
+    },
+    {
+     "tipo": "nota",
+     "texto": "*A IA monta um resumo interno do perfil do jogador e cria uma pergunta única, feita sob medida para ir mais fundo naquilo que o perfil ainda não revelou. Nikola faz a pergunta como conversa de jantar. A resposta é guardada com o resumo, e o Luminoso vai usá-los no Ato 3 (Chave 2). Na tela, só aparecem a pergunta e a resposta. O jogador não sabe que foi lido.*"
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Exemplos do tom da pergunta (a IA cria a sua, nunca repete):*"
+    },
+    {
+     "tipo": "nota",
+     "texto": "- *Para quem mentiu ao pai sobre a mãe: \"Existe alguma verdade que você guarda porque acha que ninguém aguentaria ouvir? Ou porque você não aguentaria dizer?\"*\n- *Para quem confiou em Julius em tudo: \"Quando foi a última vez que você tomou uma decisão sem perguntar a ninguém?\"*\n- *Para quem foi misericordioso com todos: \"Você perdoaria quem matou seu pai, se ele pedisse perdão?\"*\n- *Para quem escreveu pouco no monte de pedras: \"O que você não disse a ele, lá no penhasco?\"*"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você responde. Nikola escuta até o fim, sem interromper. Depois acena devagar e volta a comer."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Obrigado — ele diz. Nada mais."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você fica com a sensação estranha de ter entregado algo, sem saber exatamente o quê."
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Depois da ceia, Nikola leva você por um corredor iluminado só por velas. Nas paredes, pintados sobre a pedra, centenas de brasões. Leões, corvos, árvores, torres, sóis. A maioria desbotada."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— São as casas que caíram — explica Nikola. — Os Vigilantes pintam aqui o brasão de toda casa que deixa de existir. Para que alguém lembre."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ele para diante de um espaço onde a tinta ainda está fresca. A torre sobre a ponte. O Passo de Vel."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Pintaram ontem — diz Nikola. — Antes de você chegar. Antes de qualquer mensageiro."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você não pergunta como eles sabiam. Tem medo da resposta."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— A sua casa morreu com o nome antigo. Mas casa não é pedra, por mais que seu pai se chamasse assim. Casa é o que se carrega. Se você vai reconstruí-la, dê a ela um nome novo. E carregue com cuidado. Daqui pra frente, tudo o que você fizer vai morar nela."
+    },
+    {
+     "tipo": "marca",
+     "marca": "casa",
+     "texto": "*O jogador escolhe o nome da nova casa e as cores. O espaço do brasão fica em branco: o animal e o lema só aparecem no final, e dependem de tudo o que o jogador fizer. Na tela, a ruína recebe o novo nome, e as primeiras coisas aparecem: a vela na capela, quem está no salão, quem está na masmorra, uma rachadura aqui, uma pedra nova ali.*"
+    },
+    {
+     "tipo": "nome_da_casa",
+     "variaveis": [
+      "casa_nome",
+      "casa_cores"
+     ],
+     "pergunta": "Qual será o nome da sua casa? E quais serão as cores dela?",
+     "observacao": "O brasão fica em branco: o animal e o lema só aparecem no final."
+    },
+    {
+     "tipo": "pausa"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Naquela noite, você não consegue dormir. Fica na janela estreita da cela, ouvindo os sinos baterem as horas e o mar batendo nas pedras."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Perto da meia-noite, um barco pequeno chega ao cais, quase afundando. Dele desce um mensageiro encharcado, que sobe as escadarias correndo. Minutos depois, vozes no corredor. Passos. Portas."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você sai da cela. No fim do corredor, sob a luz de uma tocha, o mensageiro está diante de Nikola e do Abade, ofegante."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— Em Solmira... na capital. Apareceu um homem. Ninguém sabe de onde. Ele está curando a Febre Cinza. Com as mãos. Só de tocar. Eu vi, irmão. Uma criança no nono dia... ele tocou, e ela abriu os olhos e pediu água."
+    },
+    {
+     "tipo": "texto",
+     "texto": "O Abade Ancel fecha os olhos e murmura uma oração. Parece aliviado. Quase feliz."
+    },
+    {
+     "tipo": "texto",
+     "texto": "— O povo está se ajoelhando nas ruas. Estão chamando ele de Luminoso. Dizem que é o enviado. Que veio salvar o reino."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Você pensa na sua mãe. No oitavo dia. Se esse homem tivesse aparecido dez meses antes, ela estaria viva. Você nunca teria parado naquela porta. Por um instante, só um instante, você sente uma esperança tão grande que dói."
+    },
+    {
+     "tipo": "texto",
+     "texto": "Nikola não diz nada. Só vira o rosto, devagar, na direção de onde você está, {parado|parada} na sombra do corredor. Ele não pode te ver. Mas sabe que você está ali."
+    },
+    {
+     "tipo": "texto",
+     "texto": "E você se lembra das últimas palavras do seu pai, no pátio, com a neve caindo."
+    },
+    {
+     "tipo": "nota",
+     "texto": "*Pelos frutos. Não pelos prodígios.*"
+    }
+   ]
+  }
+ ],
+ "depois_do_ato": {
+  "tipo": "fim_do_ato",
+  "tela": "FimAto1",
+  "casa": "mostra a casa como está, sem explicações; brasão em branco",
+  "fala_nikola": "Eu já comecei a ler você. Ainda não sei como esta história termina. Mas sei que, no final, você vai descobrir quem é. A sua casa vai dizer.",
+  "proxima_etapa": "aviso_por_email"
+ },
+ "variaveis_derivadas": [
+  {
+   "variavel": "folha_com_jogador",
+   "depois_de": "d07_correu_para",
+   "regra": "verdadeiro se folha == escondeu, ou se correu_para == escritorio; senão falso (a folha queimou no castelo)"
+  },
+  {
+   "variavel": "nell_no_grupo",
+   "depois_de": "d13_ladra",
+   "regra": "verdadeiro se ladra em [trabalho, porcao]"
+  }
+ ],
+ "variaveis": [
+  "abade",
+  "andarilho_pergunta",
+  "casa_cores",
+  "casa_nome",
+  "chave1_resposta",
+  "correu_para",
+  "corrida",
+  "elian_vinganca",
+  "elin_convite",
+  "elin_despedida",
+  "enterro",
+  "espada",
+  "folha",
+  "folha_com_jogador",
+  "invasor",
+  "kellan_pedido",
+  "kellan_portao",
+  "ladra",
+  "lugar_festa",
+  "maren_encontro",
+  "monte_texto",
+  "nell_no_grupo",
+  "nikola_leu",
+  "resposta_pai",
+  "sabine_corredor",
+  "sabine_penhasco",
+  "tenda"
+ ]
+}

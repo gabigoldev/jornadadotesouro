@@ -1,0 +1,9 @@
+{
+  "name": "jornada-do-tesouro",
+  "private": true,
+  "type": "module",
+  "description": "Jornada do Tesouro — um livro que se escreve com as suas escolhas.",
+  "scripts": {
+    "dev": "npx --yes serve -l 3000 ."
+  }
+}
