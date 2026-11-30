@@ -72,7 +72,7 @@ function telaCapa() {
 
   const dica = h('div', { class: 'dica' },
     h('span', { class: 'dica-principal' }, 'Toque na capa para abrir'),
-    h('span', { class: 'dica-menor' }, 'Ato 1 grátis · sem cadastro'));
+    h('span', { class: 'dica-menor' }, 'Leitura grátis · sem cadastro'));
 
   const palco = h('section', { class: 'palco' }, livro, dica);
   let aberto = false;
@@ -98,7 +98,7 @@ function telaResumo() {
       '<p><strong>Você lê.</strong> Um mistério em cinco atos, num reino dividido pela guerra e por uma praga, onde um homem que cura começa a ser chamado de salvador.</p>' +
       '<p><strong>Você escolhe.</strong> De tempos em tempos, a história para e espera por você. Nenhuma escolha tem resposta certa. Todas têm consequências.</p>' +
       '<p><strong>O livro conta quem você é.</strong> No fim, o último capítulo é escrito sobre você. E a sua história inteira vira um livro que ninguém mais terá.</p>' }),
-    h('div', { class: 'caixa', html: 'O Ato 1 é grátis. Para ler o final, receber a revelação sobre você e o seu livro completo: <strong>R$ 14,90, uma vez só.</strong>' }),
+    h('div', { class: 'caixa', html: 'Quase toda a história é grátis. Só a parte final é paga: o desfecho, a revelação sobre você e o seu livro completo, por <strong>R$ 14,90, uma vez só.</strong>' }),
     h('button', { class: 'virar', type: 'button', html: 'Próxima página ' + SETA, onclick: () => { virarFolha(); telaEntrar(); } }));
   trocarTela(h('section', { class: 'palco' }, pagina));
 }
@@ -456,12 +456,12 @@ async function telaFim() {
       h('div', { class: 'centro', style: 'display:flex;flex-direction:column;gap:6px;margin-top:10px' },
         h('span', { class: 'rotulo' }, 'Ato 2 · As Alianças'),
         h('h1', { class: 'titulo' }, 'A jornada continua')),
-      h('p', { style: 'margin:0;font-size:17px;line-height:1.5' }, 'Os próximos atos estão sendo escritos. Deixe o seu e-mail e avisamos assim que a próxima parte estiver pronta. O seu marcador e as suas escolhas ficam guardados.'),
+      h('p', { style: 'margin:0;font-size:17px;line-height:1.5' }, 'Os próximos atos também são grátis e estão sendo escritos. Deixe o seu e-mail e avisamos assim que a próxima parte estiver pronta. O seu marcador e as suas escolhas ficam guardados.'),
       estado.emailAviso
         ? h('div', { class: 'confirmacao' }, h('span', {}, `Você será avisado em ${estado.emailAviso}.`))
         : form,
       msg,
-      h('div', { class: 'caixa centro', html: 'Quando a história estiver completa: o final, a revelação sobre você e o seu livro inteiro por <strong>R$ 14,90</strong>, uma vez só.' }),
+      h('div', { class: 'caixa centro', html: 'Só a parte final é paga: o desfecho, a revelação sobre você e o seu livro inteiro, por <strong>R$ 14,90</strong>, uma vez só.' }),
       h('button', { class: 'link-claro', style: 'color:#7A2E22;align-self:center', type: 'button', onclick: () => { location.hash = '#/'; } }, 'Voltar à capa'))));
 }
 

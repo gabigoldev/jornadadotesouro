@@ -11,11 +11,11 @@ Site: jornadadotesouro.com.br
 | `index.html`, `css/`, `js/` | O site: capa que abre, resumo, ex-libris, leitor e fim do Ato 1 |
 | `js/motor.js` | O motor do livro: estado da leitura, condições, efeitos, gênero `{ele|ela}` |
 | `js/som.js` | Som das folhas, gerado no navegador |
-| `data/ato1.json` | O Ato 1 (grátis) no formato do jogo |
+| `data/ato1.json` | O Ato 1 no formato do jogo |
 | `api/aviso.js` | Guarda o e-mail de quem quer o aviso do Ato 2 (Supabase) |
 | `img/capa.jpg` | A capa |
 
-**Regra importante:** só o conteúdo grátis fica neste repositório. O texto dos Atos 2 a 5, os finais e a revelação nunca entram aqui. Eles vão ficar no servidor e só serão entregues depois do pagamento.
+**Regra importante:** quase toda a história é grátis e pode ficar neste repositório. Só a parte final é paga (R$ 14,90, uma vez só): o desfecho, os finais, a revelação e o Livro da Sua História. Esse conteúdo nunca entra aqui. Ele fica no servidor e só é entregue depois do pagamento.
 
 ## Rodar no computador
 

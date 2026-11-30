@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- céu claro (esquerda) -->
+    <linearGradient id="ceuClaro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6E9FC6"/>
+      <stop offset="0.55" stop-color="#B9D2E2"/>
+      <stop offset="0.85" stop-color="#F2D9A6"/>
+    </linearGradient>
+    <!-- céu cinzento (direita) -->
+    <linearGradient id="ceuCinza" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#55595F"/>
+      <stop offset="0.6" stop-color="#8C8F92"/>
+      <stop offset="0.85" stop-color="#B7B2A8"/>
+    </linearGradient>
+    <!-- passagem suave entre os dois céus -->
+    <linearGradient id="divisa" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.38" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.62" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="mascaraCinza">
+      <rect width="1600" height="1000" fill="url(#divisa)"/>
+    </mask>
+    <radialGradient id="sol" cx="0.22" cy="0.3" r="0.35">
+      <stop offset="0" stop-color="#FFF6DC" stop-opacity="0.95"/>
+      <stop offset="0.25" stop-color="#FCE7B4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FCE7B4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="montanhaLonge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8FA6B8"/>
+      <stop offset="1" stop-color="#7E8186"/>
+    </linearGradient>
+    <linearGradient id="montanhaPerto" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5E7488"/>
+      <stop offset="1" stop-color="#55575B"/>
+    </linearGradient>
+    <linearGradient id="colina" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3E4A3A"/>
+      <stop offset="1" stop-color="#34363A"/>
+    </linearGradient>
+    <linearGradient id="chao" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A2C26"/>
+      <stop offset="1" stop-color="#16140F"/>
+    </linearGradient>
+    <filter id="desfoque"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="desfoqueForte"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+
+  <!-- céus -->
+  <rect width="1600" height="1000" fill="url(#ceuClaro)"/>
+  <rect width="1600" height="1000" fill="url(#ceuCinza)" mask="url(#mascaraCinza)"/>
+  <rect width="1600" height="1000" fill="url(#sol)"/>
+
+  <!-- nuvens claras -->
+  <g fill="#FFFFFF" opacity="0.7" filter="url(#desfoque)">
+    <ellipse cx="260" cy="180" rx="150" ry="22"/>
+    <ellipse cx="420" cy="230" rx="110" ry="16"/>
+    <ellipse cx="560" cy="150" rx="90" ry="14"/>
+  </g>
+  <!-- nuvens cinzentas -->
+  <g filter="url(#desfoqueForte)">
+    <ellipse cx="1180" cy="140" rx="260" ry="70" fill="#4A4D52" opacity="0.75"/>
+    <ellipse cx="1420" cy="210" rx="240" ry="80" fill="#3F4247" opacity="0.8"/>
+    <ellipse cx="1020" cy="250" rx="200" ry="50" fill="#5C5F63" opacity="0.6"/>
+    <ellipse cx="1300" cy="320" rx="300" ry="60" fill="#6A6C6F" opacity="0.5"/>
+  </g>
+  <!-- chuva fina ao longe, só do lado cinzento -->
+  <g stroke="#6A6D70" stroke-width="1.5" opacity="0.35">
+    <path d="M1240 330 L1225 470 M1290 340 L1275 480 M1340 330 L1325 470 M1390 345 L1375 485 M1440 335 L1425 475 M1490 340 L1475 480"/>
+  </g>
+
+  <!-- montanhas -->
+  <path d="M0 600 L120 520 L230 560 L360 470 L480 540 L600 490 L720 560 L860 480 L980 545 L1110 470 L1240 540 L1370 480 L1500 535 L1600 500 L1600 1000 L0 1000 Z" fill="url(#montanhaLonge)" opacity="0.85"/>
+  <path d="M0 660 L150 600 L300 640 L430 580 L560 640 L700 600 L840 650 L990 590 L1130 645 L1280 600 L1430 650 L1600 610 L1600 1000 L0 1000 Z" fill="url(#montanhaPerto)"/>
+
+  <!-- colina com o castelo (à esquerda) e o abismo com a ponte -->
+  <path d="M0 760 C180 700 330 690 470 720 L520 735 L560 1000 L0 1000 Z" fill="url(#colina)"/>
+  <path d="M760 740 C900 700 1080 700 1250 730 C1400 755 1520 740 1600 725 L1600 1000 L720 1000 Z" fill="url(#colina)"/>
+
+  <!-- castelo -->
+  <g fill="#2C302A">
+    <rect x="250" y="600" width="46" height="118"/>
+    <path d="M246 600 h54 v-10 h-8 v6 h-8 v-6 h-8 v6 h-8 v-6 h-8 v6 h-8 v-6 h-6 Z"/>
+    <path d="M273 552 L298 590 L248 590 Z"/>
+    <rect x="296" y="650" width="120" height="68"/>
+    <path d="M296 650 h120 v-8 h-10 v5 h-10 v-5 h-10 v5 h-10 v-5 h-10 v5 h-10 v-5 h-10 v5 h-10 v-5 h-10 v5 h-10 v-5 h-10 v5 h-10 Z"/>
+    <rect x="390" y="620" width="34" height="98"/>
+    <path d="M407 588 L428 620 L386 620 Z"/>
+  </g>
+  <g fill="#F2C46A" opacity="0.85">
+    <rect x="268" y="625" width="6" height="10" rx="2"/>
+    <rect x="340" y="672" width="6" height="9" rx="2"/>
+    <rect x="402" y="640" width="6" height="10" rx="2"/>
+  </g>
+
+  <!-- a ponte de pedra sobre o abismo -->
+  <path d="M500 742 L780 742 L780 756 C700 756 690 820 640 820 C590 820 580 756 500 756 Z" fill="#33352F"/>
+  <g stroke="#2B2D28" stroke-width="3">
+    <path d="M500 742 V730 M540 742 V732 M580 742 V732 M620 742 V732 M660 742 V732 M700 742 V732 M740 742 V732 M780 742 V730"/>
+  </g>
+
+  <!-- chão -->
+  <path d="M0 860 C300 830 600 845 900 835 C1200 825 1400 845 1600 830 L1600 1000 L0 1000 Z" fill="url(#chao)"/>
+</svg>
