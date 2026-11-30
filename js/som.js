@@ -50,8 +50,33 @@ export function virarFolha(atraso = 0, intensidade = 1) {
 }
 
 export function abrirLivro() {
-  virarFolha(0, 1.2);
-  virarFolha(0.55, 0.8);
-  virarFolha(0.8, 0.8);
-  virarFolha(1.05, 0.8);
+  virarFolha(0.05, 1.3);   // a capa
+  virarFolha(0.8, 0.75);   // as folhas, uma depois da outra
+  virarFolha(1.05, 0.75);
+  virarFolha(1.3, 0.75);
+  virarFolha(1.55, 0.75);
+}
+
+// O "sopro" de ser puxado para dentro do livro: ruído grave que sobe.
+export function sugar() {
+  if (!ligado) return;
+  const c = contexto();
+  if (!c) return;
+  const dur = 0.9;
+  const buffer = c.createBuffer(1, Math.floor(c.sampleRate * dur), c.sampleRate);
+  const d = buffer.getChannelData(0);
+  for (let i = 0; i < d.length; i++) {
+    const t = i / d.length;
+    d[i] = (Math.random() * 2 - 1) * Math.sin(Math.PI * t) ** 1.5;
+  }
+  const fonte = c.createBufferSource();
+  fonte.buffer = buffer;
+  const filtro = c.createBiquadFilter();
+  filtro.type = 'lowpass';
+  filtro.frequency.setValueAtTime(200, c.currentTime);
+  filtro.frequency.exponentialRampToValueAtTime(2400, c.currentTime + dur);
+  const ganho = c.createGain();
+  ganho.gain.value = 0.28;
+  fonte.connect(filtro).connect(ganho).connect(c.destination);
+  fonte.start();
 }

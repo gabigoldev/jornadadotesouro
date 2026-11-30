@@ -13,7 +13,8 @@ Site: jornadadotesouro.com.br
 | `js/som.js` | Som das folhas, gerado no navegador |
 | `data/ato1.json` | O Ato 1 no formato do jogo |
 | `api/aviso.js` | Guarda o e-mail de quem quer o aviso do Ato 2 (Supabase) |
-| `img/capa.jpg` | A capa |
+| `img/capa.jpg` | A pintura do banquete, no quadro da capa |
+| `img/fundo-largo.jpg`, `img/fundo-alto.jpg` | O cenário de fundo (computador e celular) |
 
 **Regra importante:** quase toda a história é grátis e pode ficar neste repositório. Só a parte final é paga (R$ 14,90, uma vez só): o desfecho, os finais, a revelação e o Livro da Sua História. Esse conteúdo nunca entra aqui. Ele fica no servidor e só é entregue depois do pagamento.
 

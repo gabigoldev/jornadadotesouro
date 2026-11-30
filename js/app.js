@@ -2,7 +2,7 @@ import {
   estadoNovo, carregar, salvar, apagar, formatar, condicao,
   aplicarEscolha, opcoesVisiveis, perguntaChave1
 } from './motor.js';
-import { abrirLivro, virarFolha, alternarSom, somLigado } from './som.js';
+import { abrirLivro, virarFolha, sugar, alternarSom, somLigado } from './som.js';
 
 const app = document.getElementById('app');
 let ato = null;          // dados do ato carregado
@@ -56,37 +56,121 @@ atualizarSom();
 
 // ---------- capa, abertura e resumo ----------
 
+const CANTO = '<svg viewBox="0 0 40 40" fill="none" stroke="#C9A25A" stroke-width="1.6" aria-hidden="true"><path d="M2 38 V8 Q2 2 8 2 H38"></path><path d="M7 33 V12 Q7 7 12 7 H33" stroke-width="1"></path><circle cx="9" cy="9" r="2.2" fill="#C9A25A"></circle></svg>';
+
 function telaCapa() {
-  const folhas = [1, 2, 3].map(() => h('div', { class: 'folha' }));
-  const livro = h('div', { class: 'livro' },
-    h('div', { class: 'livro-miolo' }),
-    ...folhas,
-    h('button', { class: 'capa-btn', type: 'button', 'aria-label': 'Abrir o livro Jornada do Tesouro', onclick: abrir },
-      h('img', { src: '/img/capa.jpg', alt: '' }),
-      h('div', { class: 'capa-sombra' }),
+  const face = (classe, ...filhos) => h('div', { class: 'face ' + classe }, ...filhos);
+  const folhas = [0.75, 1.0, 1.25, 1.5].map((t) => h('div', { class: 'folha', style: `--atraso:${t}s` }, face('frente'), face('verso')));
+  const capa = h('button', { class: 'capa', type: 'button', 'aria-label': 'Abrir o livro Jornada do Tesouro', onclick: abrir },
+    face('capa-frente',
       h('div', { class: 'capa-lombada' }),
+      h('div', { class: 'capa-moldura' }),
+      ...['c1', 'c2', 'c3', 'c4'].map((c) => h('div', { class: 'canto ' + c, html: CANTO })),
       h('div', { class: 'capa-topo' },
         h('span', { class: 'capa-sobre' }, 'Um livro em cinco atos'),
         h('span', { class: 'capa-titulo', html: 'Jornada<br>do Tesouro' })),
-      h('div', { class: 'capa-sub' }, 'A sua casa diz quem você é')));
+      h('div', { class: 'capa-quadro' }, h('img', { src: '/img/capa.jpg', alt: '' })),
+      h('div', { class: 'capa-sub' }, 'A sua casa diz quem você é')),
+    face('capa-verso verso'));
+
+  const livro = h('div', { class: 'livro' },
+    h('div', { class: 'contracapa' }),
+    h('div', { class: 'miolo', html: ORNAMENTO.replace('class="ornamento"', 'class="ornamento miolo-ornamento"') }),
+    ...folhas.reverse(),
+    capa);
+  const cena = h('div', { class: 'cena' }, livro);
 
   const dica = h('div', { class: 'dica' },
-    h('span', { class: 'dica-principal' }, 'Toque na capa para abrir'),
+    h('span', { class: 'dica-principal' }, 'Toque no livro para abrir'),
     h('span', { class: 'dica-menor' }, 'Leitura grátis · sem cadastro'));
 
-  const palco = h('section', { class: 'palco' }, livro, dica);
+  const canvas = h('canvas', { class: 'particulas', 'aria-hidden': 'true' });
+  const palco = h('section', { class: 'palco' },
+    h('div', { class: 'vortice', 'aria-hidden': 'true' }),
+    h('div', { class: 'halo', 'aria-hidden': 'true' }),
+    canvas, cena, dica);
+
+  const particulas = iniciarParticulas(canvas, palco);
   let aberto = false;
-  let timer = null;
+  const timers = [];
 
   function abrir() {
     if (aberto) return;
     aberto = true;
-    palco.classList.add('abrindo');
+    palco.classList.add('aberto');
     abrirLivro();
-    dica.replaceChildren(h('button', { class: 'link-claro', type: 'button', onclick: () => { clearTimeout(timer); telaResumo(); } }, 'Pular'));
-    timer = setTimeout(telaResumo, 1750);
+    dica.replaceChildren(h('button', { class: 'link-claro', type: 'button', onclick: irResumo }, 'Pular'));
+    timers.push(setTimeout(() => { palco.classList.add('sugando'); particulas.acelerar(); }, 1900));
+    timers.push(setTimeout(() => { palco.classList.add('mergulho'); sugar(); }, 2300));
+    timers.push(setTimeout(irResumo, 3150));
   }
+  function irResumo() { timers.forEach(clearTimeout); particulas.parar(); telaResumo(); }
+
   trocarTela(palco);
+}
+
+// Poeira de luz que espirala do cenário para dentro do livro.
+function iniciarParticulas(canvas, palco) {
+  const reduzir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ctx = canvas.getContext('2d');
+  let w = 0, hgt = 0, ativo = true, veloc = 1;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const N = window.innerWidth < 600 ? 45 : 80;
+  const ps = [];
+  function medir() {
+    w = palco.clientWidth; hgt = palco.clientHeight;
+    canvas.width = w * dpr; canvas.height = hgt * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  function nova(p = {}) {
+    const raioMax = Math.hypot(w, hgt) * 0.6;
+    p.ang = Math.random() * Math.PI * 2;
+    p.r = raioMax * (0.55 + Math.random() * 0.45);
+    p.vel = 0.0025 + Math.random() * 0.004;
+    p.tam = 0.8 + Math.random() * 1.8;
+    p.cor = Math.random() < 0.7 ? '255,214,140' : '255,245,220';
+    return p;
+  }
+  medir();
+  for (let i = 0; i < N; i++) { const p = nova(); p.r *= Math.random(); ps.push(p); }
+  window.addEventListener('resize', medir);
+  function quadro() {
+    if (!ativo || !canvas.isConnected) { window.removeEventListener('resize', medir); return; }
+    ctx.clearRect(0, 0, w, hgt);
+    const cx = w / 2, cy = hgt * 0.46;
+    for (const p of ps) {
+      p.ang -= p.vel * veloc * 1.6;
+      p.r -= (0.25 + p.r * 0.0035) * veloc;
+      if (p.r < 18) nova(p);
+      const x = cx + Math.cos(p.ang) * p.r, y = cy + Math.sin(p.ang) * p.r * 0.82;
+      const alfa = Math.min(1, p.r / 120) * 0.85;
+      ctx.beginPath();
+      ctx.fillStyle = `rgba(${p.cor},${alfa})`;
+      ctx.arc(x, y, p.tam, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    requestAnimationFrame(quadro);
+  }
+  if (!reduzir) requestAnimationFrame(quadro);
+  return {
+    acelerar() { veloc = 6; },
+    parar() { ativo = false; }
+  };
+}
+
+// Uma folha que vira por cima da tela, enquanto a próxima tela aparece embaixo.
+let virandoAgora = false;
+function virarPagina(depois) {
+  if (virandoAgora) return;
+  virandoAgora = true;
+  setTimeout(() => { virandoAgora = false; }, 800);
+  virarFolha();
+  const reduzir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduzir) { virandoAgora = false; depois(); return; }
+  const folha = h('div', { class: 'virando', 'aria-hidden': 'true' }, h('div', { class: 'lamina' }));
+  document.body.append(folha);
+  setTimeout(depois, 330);
+  setTimeout(() => folha.remove(), 800);
 }
 
 function telaResumo() {
@@ -99,7 +183,7 @@ function telaResumo() {
       '<p><strong>Você escolhe.</strong> De tempos em tempos, a história para e espera por você. Nenhuma escolha tem resposta certa. Todas têm consequências.</p>' +
       '<p><strong>O livro conta quem você é.</strong> No fim, o último capítulo é escrito sobre você. E a sua história inteira vira um livro que ninguém mais terá.</p>' }),
     h('div', { class: 'caixa', html: 'Quase toda a história é grátis. Só a parte final é paga: o desfecho, a revelação sobre você e o seu livro completo, por <strong>R$ 14,90, uma vez só.</strong>' }),
-    h('button', { class: 'virar', type: 'button', html: 'Próxima página ' + SETA, onclick: () => { virarFolha(); telaEntrar(); } }));
+    h('button', { class: 'virar', type: 'button', html: 'Próxima página ' + SETA, onclick: () => virarPagina(telaEntrar) }));
   trocarTela(h('section', { class: 'palco' }, pagina));
 }
 
@@ -112,8 +196,8 @@ function telaEntrar() {
       ? `Este livro pertence a ${estado.nome}. Você pode continuar de onde parou.`
       : 'Comece agora, sem cadastro. O seu progresso fica guardado neste aparelho, como um marcador entre as páginas.'),
     temLeitura
-      ? h('button', { class: 'btn', type: 'button', onclick: () => { virarFolha(); location.hash = estado.fimDoAto ? '#/fim' : '#/livro'; } }, 'Continuar de onde parei')
-      : h('button', { class: 'btn', type: 'button', onclick: () => { virarFolha(); telaRosto(); } }, 'Começar a ler de graça'),
+      ? h('button', { class: 'btn', type: 'button', onclick: () => virarPagina(() => { location.hash = estado.fimDoAto ? '#/fim' : '#/livro'; }) }, 'Continuar de onde parei')
+      : h('button', { class: 'btn', type: 'button', onclick: () => virarPagina(telaRosto) }, 'Começar a ler de graça'),
     temLeitura ? h('button', { class: 'link-claro', style: 'color:#7A2E22', type: 'button', onclick: recomecar }, 'Começar uma nova leitura') : null,
     h('p', { class: 'obs' }, 'Em breve: entrar com o seu e-mail para continuar em outro aparelho.'));
 
@@ -137,7 +221,7 @@ function telaRosto() {
         h('div', { html: ORNAMENTO }),
         h('p', { style: 'margin:0;font-family:var(--serifa-titulo);font-style:italic;font-size:20px;color:#5A4A38' }, 'A sua casa diz quem você é')),
       h('p', { class: 'dedicatoria' }, 'Para quem já correu para salvar a coisa errada de uma casa em chamas. E para quem ainda vai ter a chance de escolher.'),
-      h('button', { class: 'virar meio', type: 'button', html: 'Virar a página ' + SETA, onclick: () => { virarFolha(); telaExLibris(); } }))));
+      h('button', { class: 'virar meio', type: 'button', html: 'Virar a página ' + SETA, onclick: () => virarPagina(telaExLibris) }))));
 }
 
 function telaExLibris() {
@@ -166,8 +250,7 @@ function telaExLibris() {
     estado = estadoNovo();
     estado.nome = n; estado.tratamento = escolha.tratamento; estado.coracao = escolha.coracao;
     guardar();
-    virarFolha();
-    telaTintaSeca();
+    virarPagina(telaTintaSeca);
   } },
     h('div', { class: 'exlibris-dentro' },
       h('div', { class: 'centro', style: 'display:flex;flex-direction:column;align-items:center;gap:6px', html:
@@ -191,7 +274,7 @@ function telaTintaSeca() {
   trocarTela(h('section', { class: 'pagina' },
     h('div', { class: 'rosto', style: 'justify-content:center;gap:22px' },
       h('p', { class: 'dedicatoria', style: 'font-size:22px', html: 'A tinta seca. Nenhuma voz agradece.<br>O livro já é seu.' }),
-      h('button', { class: 'virar meio', type: 'button', html: 'Ir para o Prólogo ' + SETA, onclick: () => { virarFolha(); location.hash = '#/livro'; } }))));
+      h('button', { class: 'virar meio', type: 'button', html: 'Ir para o Prólogo ' + SETA, onclick: () => virarPagina(() => { location.hash = '#/livro'; }) }))));
 }
 
 // ---------- o leitor ----------
@@ -312,12 +395,13 @@ function seguir(ctx) {
   ctx.leitura.append(h('button', {
     class: 'virar' + (ultimo ? ' meio' : ''), type: 'button',
     html: (ultimo ? 'Fim do Ato 1 ' : 'Virar a página ') + SETA,
-    onclick: () => {
-      virarFolha();
+    onclick: (e) => {
+      if (e.currentTarget.disabled) return;
+      e.currentTarget.disabled = true;
       estado.capitulo++; estado.bloco = 0;
       if (ultimo) estado.fimDoAto = true;
       guardar();
-      if (ultimo) location.hash = '#/fim'; else telaLivro();
+      virarPagina(() => { if (ultimo) location.hash = '#/fim'; else telaLivro(); });
     }
   }));
 }
