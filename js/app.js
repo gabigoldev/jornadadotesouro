@@ -352,12 +352,22 @@ function desenhar(b, ctx, reconstruindo) {
 }
 
 function desenharEscolha(op, ctx) {
-  ctx.leitura.append(h('p', { class: 'escolhida', html: formatar(op.frase_livro, estado) }));
+  const marco = h('p', { class: 'escolhida', html: formatar(op.frase_livro, estado) });
+  ctx.leitura.append(marco);
   for (const c of op.consequencia || []) ctx.leitura.append(paragrafo(c, ctx));
+  return marco;
+}
+
+// Depois de uma escolha, a leitura continua exatamente no texto que ela gerou.
+function focarEm(el) {
+  if (!el || !el.isConnected) return;
+  const reduzir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(() => el.scrollIntoView({ behavior: reduzir ? 'auto' : 'smooth', block: 'start' }));
 }
 
 function desenharRespondido(b, ctx) {
   const L = ctx.leitura;
+  const antes = L.children.length;
   if (b.tipo === 'resposta_livre') {
     const t = estado.respostas.monte_texto;
     if (t) L.append(h('p', { class: 'escolhida' }, `"${t}"`));
@@ -372,6 +382,7 @@ function desenharRespondido(b, ctx) {
     const c = estado.respostas.casa;
     if (c) L.append(h('p', { class: 'escolhida' }, `A casa se chamará ${c.nome}.`));
   }
+  return L.children[antes] || null;
 }
 
 // Avança pelos blocos até o próximo que pede algo do leitor.
@@ -417,10 +428,11 @@ function perguntar(b, ctx) {
       pararRelogio();
       aplicarEscolha(estado, b, op, Math.round(performance.now() - inicio), esgotou);
       caixa.remove();
-      desenharEscolha(op, ctx);
+      const marco = desenharEscolha(op, ctx);
       estado.bloco++;
       guardar();
       seguir(ctx);
+      focarEm(marco);
     };
     if (b.tempo_segundos) {
       const barra = h('span');
@@ -435,7 +447,6 @@ function perguntar(b, ctx) {
     for (const op of opcoesVisiveis(b, estado)) {
       caixa.append(h('button', { class: 'opcao', type: 'button', html: formatar(op.texto, estado), onclick: () => escolher(op, false) }));
     }
-    caixa.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     return;
   }
 
@@ -447,10 +458,11 @@ function perguntar(b, ctx) {
       h('button', { class: 'btn', type: 'button', onclick: () => {
         estado.respostas.monte_texto = area.value.trim();
         caixa.remove();
-        desenharRespondido(b, ctx);
+        const marco = desenharRespondido(b, ctx);
         estado.bloco++;
         guardar();
         seguir(ctx);
+        focarEm(marco);
       } }, 'Dizer'));
     return;
   }
@@ -464,10 +476,11 @@ function perguntar(b, ctx) {
       h('button', { class: 'btn', type: 'button', onclick: () => {
         estado.respostas.chave1 = { pergunta, resposta: area.value.trim() };
         caixa.remove();
-        desenharRespondido(b, ctx);
+        const marco = desenharRespondido(b, ctx);
         estado.bloco++;
         guardar();
         seguir(ctx);
+        focarEm(marco);
       } }, 'Responder'));
     return;
   }
@@ -488,10 +501,11 @@ function perguntar(b, ctx) {
         if (!nome.value.trim() || !cor) { aviso.textContent = 'Dê um nome e escolha uma cor.'; return; }
         estado.respostas.casa = { nome: nome.value.trim(), cor };
         caixa.remove();
-        desenharRespondido(b, ctx);
+        const marco = desenharRespondido(b, ctx);
         estado.bloco++;
         guardar();
         seguir(ctx);
+        focarEm(marco);
       } }, 'Pintar o nome na parede'),
       aviso);
   }

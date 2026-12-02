@@ -266,14 +266,14 @@ legend { padding: 0 0 8px; font-size: 15px; color: #5A4A38; }
 .opcao:hover { border-color: var(--vinho); }
 .relogio { height: 3px; background: var(--linha); border-radius: 2px; overflow: hidden; }
 .relogio span { display: block; height: 100%; background: var(--vinho); width: 100%; transition: width .1s linear; }
-.escolhida { margin: 0; font-size: clamp(18px, 4.6vw, 19.5px); line-height: 1.62; font-style: italic; color: var(--tinta-suave); }
+.escolhida { scroll-margin-top: 76px; margin: 0; font-size: clamp(18px, 4.6vw, 19.5px); line-height: 1.62; font-style: italic; color: var(--tinta-suave); }
 .area-texto { width: 100%; min-height: 140px; padding: 12px 14px; background: #FBF7EF; border: 1px solid var(--borda); border-radius: 3px; font-family: var(--serifa-texto); font-size: 18px; line-height: 1.5; color: var(--tinta); resize: vertical; }
 .campo { width: 100%; min-height: 50px; padding: 10px 14px; background: #FBF7EF; border: 1px solid var(--borda); border-radius: 3px; font-family: var(--serifa-texto); font-size: 18px; color: var(--tinta); }
 .rotulo-campo { display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: #5A4A38; }
 .cores { display: flex; gap: 10px; }
 .cor { width: 44px; height: 44px; border-radius: 22px; border: 2px solid transparent; cursor: pointer; }
 .cor[aria-pressed="true"] { border-color: var(--tinta); box-shadow: 0 0 0 3px var(--papel) inset; }
-.nikola { padding: 16px 18px; border-left: 0; background: #EFE5D2; border-radius: 3px; font-style: italic; font-size: 19px; line-height: 1.5; }
+.nikola { scroll-margin-top: 76px; padding: 16px 18px; border-left: 0; background: #EFE5D2; border-radius: 3px; font-style: italic; font-size: 19px; line-height: 1.5; }
 .rodape-pagina { margin-top: auto; padding: 0 0 22px; text-align: center; font-size: 13px; color: #8A7760; }
 
 /* cena dourada (a praia do Andarilho) */
